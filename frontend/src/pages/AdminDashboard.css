@@ -1,0 +1,897 @@
+/* TỔNG QUAN ADMIN */
+
+.admin-dashboard-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    color: #344b55;
+    font-family: inherit;
+}
+
+/* TOPBAR */
+
+.admin-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.admin-page-eyebrow,
+.admin-section-eyebrow {
+    display: inline-block;
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.15px;
+}
+
+.admin-topbar h2 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 22px;
+    font-weight: 750;
+}
+
+.admin-topbar p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.admin-account {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+}
+
+.admin-avatar {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #dbe9ed;
+    border-radius: 50%;
+    background: #eaf3f5;
+    color: #527f8a;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.admin-account-info {
+    min-width: 0;
+}
+
+.admin-account strong,
+.admin-account span {
+    display: block;
+}
+
+.admin-account strong {
+    max-width: 210px;
+    overflow: hidden;
+    color: #405b65;
+    font-size: 12px;
+    font-weight: 650;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.admin-account span {
+    margin-top: 5px;
+    color: #8998a0;
+    font-size: 11px;
+}
+
+/* WELCOME */
+
+.admin-welcome {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 40%);
+    align-items: stretch;
+    gap: 28px;
+    min-height: 260px;
+    margin-top: 28px;
+    overflow: hidden;
+    border: 1px solid #e2edf0;
+    border-radius: 16px;
+    background: linear-gradient(115deg, #f0f7f9, #f8fbfb);
+}
+
+.admin-welcome-content {
+    align-self: center;
+    padding: 31px 0 31px 34px;
+}
+
+.admin-welcome-label {
+    color: #5e929f;
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 1.2px;
+}
+
+.admin-welcome h1 {
+    max-width: 580px;
+    margin-top: 13px;
+    color: #294f5d;
+    font-size: clamp(22px, 2.6vw, 29px);
+    line-height: 1.4;
+}
+
+.admin-welcome p {
+    max-width: 590px;
+    margin-top: 11px;
+    color: #71858e;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.admin-welcome-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding: 10px 15px;
+    border: 1px solid #527f8a;
+    border-radius: 8px;
+    background: #527f8a;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 650;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.admin-welcome-button:hover {
+    border-color: #416d78;
+    background: #416d78;
+    transform: translateY(-1px);
+}
+
+.admin-welcome-button span {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.admin-welcome-media {
+    min-height: 260px;
+    overflow: hidden;
+    background: #eaf3f5;
+}
+
+.admin-welcome-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 260px;
+    object-fit: cover;
+    object-position: 65% center;
+}
+
+/* SECTION HEADING */
+
+.admin-dashboard-content,
+.admin-dashboard-detail,
+.admin-appointment-stats-section,
+.admin-recent-section {
+    margin-top: 34px;
+}
+
+.admin-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.admin-section-heading h2 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 18px;
+    font-weight: 750;
+}
+
+.admin-section-heading p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* NÚT LÀM MỚI */
+
+.admin-dashboard-refresh {
+    padding: 9px 14px;
+    border: 1px solid #dce8ec;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.admin-dashboard-refresh:hover {
+    border-color: #a9c4ca;
+    background: #f4f8f9;
+}
+
+.admin-dashboard-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* THÔNG BÁO VÀ ĐANG TẢI */
+
+.admin-dashboard-alert {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 23px;
+    padding: 14px 17px;
+    border: 1px solid #f0d2cf;
+    border-radius: 8px;
+    background: #fff8f7;
+    color: #b65c52;
+    font-size: 12px;
+}
+
+.admin-dashboard-alert button {
+    padding: 7px 12px;
+    border: 1px solid #e8c9c5;
+    border-radius: 6px;
+    background: #fff;
+    color: #b65c52;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-dashboard-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 125px;
+    margin-top: 25px;
+    border: 1px solid #e8edef;
+    border-radius: 10px;
+    background: #fff;
+    color: #788b92;
+    font-size: 12px;
+}
+
+.admin-dashboard-loading span {
+    color: #6b9ba8;
+    font-size: 22px;
+}
+
+/* THỐNG KÊ CHÍNH */
+
+.admin-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.admin-stat-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 192px;
+    padding: 20px;
+    border: 1px solid #e7edef;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.025);
+    transition: 0.2s ease;
+}
+
+.admin-stat-card:hover {
+    border-color: #cbdfe4;
+    box-shadow: 0 7px 19px rgba(35, 75, 90, 0.055);
+    transform: translateY(-2px);
+}
+
+.admin-stat-card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    color: #788b92;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.admin-stat-icon {
+    width: 39px;
+    height: 39px;
+    flex: 0 0 39px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.account-icon {
+    background: #edf4f6;
+}
+
+.appointment-icon {
+    background: #f0f4fc;
+}
+
+.service-icon {
+    background: #f2f7f0;
+}
+
+.payment-icon {
+    background: #f8f4ec;
+}
+
+.admin-stat-value {
+    display: block;
+    margin-top: 16px;
+    color: #344b55;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.admin-stat-value small {
+    color: #9aa9ae;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.admin-stat-money {
+    display: block;
+    margin-top: 16px;
+    color: #527f8a;
+    font-size: clamp(16px, 1.8vw, 21px);
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.admin-stat-card>p {
+    margin-top: 8px;
+    color: #89999f;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.admin-stat-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    width: fit-content;
+    margin-top: auto;
+    padding-top: 13px;
+    color: #568b98;
+    font-size: 10px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.admin-stat-link:hover {
+    color: #315f6c;
+}
+
+.admin-stat-caption {
+    margin-top: auto;
+    padding-top: 13px;
+    color: #9aa7ac;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+/* THỐNG KÊ CHI TIẾT */
+
+.admin-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.admin-detail-card {
+    padding: 21px;
+    border: 1px solid #e7edef;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.025);
+}
+
+.admin-detail-card h3 {
+    margin: 0 0 17px;
+    color: #405963;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.admin-detail-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 11px 0;
+    border-bottom: 1px solid #f0f3f4;
+    color: #788b92;
+    font-size: 11px;
+}
+
+.admin-detail-row:last-of-type {
+    border-bottom: none;
+}
+
+.admin-detail-row strong {
+    color: #405963;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.admin-detail-footer {
+    margin-top: 13px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f2;
+    color: #89999f;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.admin-text-success {
+    color: #579777 !important;
+}
+
+.admin-text-muted {
+    color: #9aa9ae !important;
+}
+
+.admin-text-warning {
+    color: #c08a4d !important;
+}
+
+/* THỐNG KÊ TRẠNG THÁI LỊCH HẸN */
+
+.admin-appointment-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding: 19px;
+    border: 1px solid #e7edef;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.025);
+}
+
+.admin-appointment-stat-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border: 1px solid #eef2f3;
+    border-radius: 8px;
+    background: #fbfcfc;
+}
+
+.admin-appointment-stat-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #71858d;
+    font-size: 10px;
+}
+
+.admin-appointment-stat-item>strong {
+    color: #405963;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.admin-status-dot {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #9aa9ae;
+}
+
+.admin-status-dot.pending {
+    background: #d5a35f;
+}
+
+.admin-status-dot.confirmed {
+    background: #6e9fdb;
+}
+
+.admin-status-dot.completed {
+    background: #66a886;
+}
+
+.admin-status-dot.reviewed {
+    background: #8e85bd;
+}
+
+.admin-status-dot.cancelled {
+    background: #c77c70;
+}
+
+.admin-status-dot.expired {
+    background: #9aa9ae;
+}
+
+.admin-status-dot.noshow {
+    background: #bd8c69;
+}
+
+/* LỊCH HẸN GẦN ĐÂY */
+
+.admin-recent-section {
+    padding: 23px;
+    border: 1px solid #e7edef;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.025);
+}
+
+.admin-recent-section .admin-section-heading {
+    margin-bottom: 20px;
+}
+
+.admin-recent-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e9eff1;
+    border-radius: 8px;
+}
+
+.admin-recent-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-recent-table thead {
+    background: #f5f8f9;
+}
+
+.admin-recent-table th {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e8edef;
+    color: #71858d;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.admin-recent-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #eef2f3;
+    color: #657b83;
+    font-size: 11px;
+    vertical-align: middle;
+}
+
+.admin-recent-table tbody tr:hover {
+    background: #f9fbfc;
+}
+
+.admin-recent-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.admin-recent-table td strong,
+.admin-recent-table td small {
+    display: block;
+}
+
+.admin-recent-table td strong {
+    color: #405963;
+    font-size: 11px;
+}
+
+.admin-recent-table td small {
+    margin-top: 5px;
+    color: #9aa9ae;
+    font-size: 10px;
+}
+
+.admin-recent-empty {
+    padding: 35px 15px;
+    color: #89999f;
+    text-align: center;
+    font-size: 12px;
+}
+
+.admin-recent-status {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-recent-status.pending_payment {
+    background: #fff6e9;
+    color: #bd8d4e;
+}
+
+.admin-recent-status.confirmed {
+    background: #edf4fc;
+    color: #6088bc;
+}
+
+.admin-recent-status.completed {
+    background: #eef8f2;
+    color: #579777;
+}
+
+.admin-recent-status.reviewed {
+    background: #f2eff9;
+    color: #8977b5;
+}
+
+.admin-recent-status.cancelled {
+    background: #fff3f1;
+    color: #bd766d;
+}
+
+.admin-recent-status.expired,
+.admin-recent-status.no_show {
+    background: #f1f3f4;
+    color: #87969c;
+}
+
+/* CHỨC NĂNG QUẢN TRỊ */
+
+.admin-content {
+    margin-top: 36px;
+}
+
+.admin-feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 21px;
+}
+
+.admin-feature-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 190px;
+    padding: 21px;
+    border: 1px solid #e7edef;
+    border-radius: 12px;
+    background: #fff;
+    color: inherit;
+    text-decoration: none;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.025);
+    transition: 0.2s ease;
+}
+
+.admin-feature-card:hover {
+    border-color: #cbdde1;
+    box-shadow: 0 7px 19px rgba(35, 75, 90, 0.055);
+    transform: translateY(-2px);
+}
+
+.admin-feature-card:focus-visible,
+.admin-welcome-button:focus-visible,
+.admin-dashboard-refresh:focus-visible {
+    outline: 3px solid rgba(91, 153, 169, 0.25);
+    outline-offset: 3px;
+}
+
+.admin-feature-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-feature-card-top>span {
+    width: 29px;
+    height: 29px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e6eef0;
+    border-radius: 50%;
+    color: #7c9da6;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.admin-feature-card:hover .admin-feature-card-top>span {
+    border-color: #c9e1e7;
+    background: #f0f8fa;
+    color: #397f91;
+    transform: translate(2px, -2px);
+}
+
+.admin-feature-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #edf4f6;
+    font-size: 20px;
+}
+
+.admin-feature-card h3 {
+    margin-top: 16px;
+    color: #405963;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.admin-feature-card p {
+    margin-top: 8px;
+    color: #788b92;
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.admin-feature-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 13px;
+    color: #568b98;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.admin-feature-action span {
+    font-size: 15px;
+    transition: transform 0.2s ease;
+}
+
+.admin-feature-card:hover .admin-feature-action span {
+    transform: translateX(3px);
+}
+
+/* GHI CHÚ */
+
+.admin-dashboard-note {
+    margin-top: 22px;
+    padding: 12px 15px;
+    border: 1px solid #e8edef;
+    border-radius: 8px;
+    background: #fff;
+    color: #89999f;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1150px) {
+    .admin-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-detail-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-appointment-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .admin-welcome {
+        grid-template-columns: minmax(0, 1fr) minmax(220px, 35%);
+        gap: 18px;
+    }
+
+    .admin-welcome-content {
+        padding-left: 25px;
+    }
+
+    .admin-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 680px) {
+    .admin-topbar {
+        align-items: flex-start;
+    }
+
+    .admin-topbar h2 {
+        font-size: 20px;
+    }
+
+    .admin-account strong {
+        max-width: 115px;
+    }
+
+    .admin-welcome {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .admin-welcome-content {
+        padding: 24px 21px;
+    }
+
+    .admin-welcome-media {
+        min-height: 165px;
+        max-height: 185px;
+    }
+
+    .admin-welcome-image {
+        min-height: 165px;
+        max-height: 185px;
+        object-position: 65% 40%;
+    }
+
+    .admin-stat-grid,
+    .admin-detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-appointment-stats {
+        grid-template-columns: 1fr;
+        padding: 13px;
+    }
+
+    .admin-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-recent-section {
+        padding: 17px 13px;
+    }
+
+    .admin-feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-stat-card {
+        min-height: 175px;
+        padding: 18px;
+    }
+}
+
+@media (max-width: 420px) {
+    .admin-dashboard-alert {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-topbar h2 {
+        font-size: 19px;
+    }
+
+    .admin-welcome h1 {
+        font-size: 22px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .admin-stat-card,
+    .admin-feature-card,
+    .admin-welcome-button {
+        transition: none;
+    }
+}

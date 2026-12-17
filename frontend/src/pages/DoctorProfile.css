@@ -1,0 +1,253 @@
+.doctor-profile-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.doctor-profile-feedback {
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid #e5edef;
+    border-radius: 11px;
+    background: #fff;
+    color: #71818b;
+    font-size: 13px;
+}
+
+.doctor-profile-error {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 25px;
+    padding: 17px 19px;
+    border: 1px solid #f0d9d6;
+    border-radius: 10px;
+    background: #fffafa;
+    color: #b85e55;
+    font-size: 13px;
+}
+
+.doctor-profile-error button {
+    flex-shrink: 0;
+    padding: 8px 13px;
+    border: 1px solid #e7c8c4;
+    border-radius: 7px;
+    background: #fff;
+    color: #a95c53;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.doctor-profile-error button:hover {
+    background: #fff2f0;
+}
+
+/* THÔNG TIN NỔI BẬT */
+
+.doctor-profile-overview {
+    display: flex;
+    align-items: center;
+    gap: 21px;
+    margin-top: 28px;
+    padding: 27px 29px;
+    border: 1px solid #e2edf0;
+    border-radius: 14px;
+    background: linear-gradient(110deg, #f0f7f9, #fbfdfd);
+}
+
+.doctor-profile-avatar {
+    width: 76px;
+    height: 76px;
+    flex: 0 0 76px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #d6e7eb;
+    border-radius: 50%;
+    background: #e3f0f3;
+    color: #477b89;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.doctor-profile-overview-info {
+    min-width: 0;
+}
+
+.doctor-profile-eyebrow {
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+.doctor-profile-overview-info h1 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.doctor-profile-overview-info p {
+    margin-top: 5px;
+    color: #71858e;
+    font-size: 13px;
+}
+
+.doctor-profile-account-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+    margin-left: auto;
+    padding: 8px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.doctor-profile-account-status.active {
+    background: #eaf5f0;
+    color: #568875;
+}
+
+.doctor-profile-account-status.inactive {
+    background: #f7eeee;
+    color: #a36560;
+}
+
+.doctor-profile-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* CÁC KHUNG THÔNG TIN */
+
+.doctor-profile-section {
+    margin-top: 23px;
+    padding: 25px 27px;
+    border: 1px solid #e6edef;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 13px rgba(35, 75, 90, 0.025);
+}
+
+.doctor-profile-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 23px;
+}
+
+.doctor-profile-section-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #edf5f7;
+    font-size: 19px;
+}
+
+.doctor-profile-section-heading h3 {
+    color: #294f5d;
+    font-size: 15px;
+}
+
+.doctor-profile-section-heading p {
+    margin-top: 5px;
+    color: #819099;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.doctor-profile-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 25px;
+}
+
+.doctor-profile-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 17px 0;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.doctor-profile-info-item span {
+    color: #84939b;
+    font-size: 12px;
+}
+
+.doctor-profile-info-item strong {
+    overflow-wrap: anywhere;
+    color: #405b65;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.5;
+}
+
+.doctor-profile-note {
+    margin: 18px 2px 0;
+    color: #8a999f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .doctor-profile-overview {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        padding: 22px;
+    }
+
+    .doctor-profile-account-status {
+        margin-left: 0;
+    }
+
+    .doctor-profile-section {
+        padding: 21px;
+    }
+}
+
+@media (max-width: 520px) {
+    .doctor-profile-overview {
+        gap: 15px;
+    }
+
+    .doctor-profile-avatar {
+        width: 61px;
+        height: 61px;
+        flex-basis: 61px;
+        font-size: 24px;
+    }
+
+    .doctor-profile-overview-info {
+        flex: 1;
+    }
+
+    .doctor-profile-overview-info h1 {
+        font-size: 19px;
+    }
+
+    .doctor-profile-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-profile-section {
+        padding: 18px;
+    }
+
+    .doctor-profile-error {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

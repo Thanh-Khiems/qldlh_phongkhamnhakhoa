@@ -1,0 +1,213 @@
+.admin-notifications-page {
+    width: 100%;
+}
+
+/* TIÊU ĐỀ */
+
+.admin-notifications-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 27px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.admin-notifications-header h2 {
+    font-size: 20px;
+}
+
+.admin-notifications-header p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 12px;
+}
+
+.admin-notifications-count {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 95px;
+    padding: 12px 17px;
+    border: 1px solid #dcecef;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.admin-notifications-count strong {
+    color: #527f8a;
+    font-size: 24px;
+}
+
+.admin-notifications-count span {
+    color: #788b92;
+    font-size: 11px;
+}
+
+/* DANH SÁCH */
+
+.admin-notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 27px;
+}
+
+.admin-notification-card {
+    display: flex;
+    gap: 16px;
+    padding: 22px;
+    border: 1px solid #e8edef;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.admin-notification-card.unread {
+    border-left: 4px solid #65a8b8;
+    background: #fbfeff;
+}
+
+.admin-notification-icon {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #eaf3f5;
+    font-size: 20px;
+}
+
+.admin-notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.admin-notification-title-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.admin-notification-title-row h3 {
+    margin: 0;
+    color: #344b55;
+    font-size: 15px;
+}
+
+.admin-notification-new {
+    padding: 4px 9px;
+    border-radius: 20px;
+    background: #e8f4f6;
+    color: #397f91;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.admin-notification-message {
+    margin: 10px 0;
+    color: #687c86;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.admin-notification-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: #8998a0;
+    font-size: 11px;
+}
+
+.admin-notification-read-button {
+    margin-top: 14px;
+    padding: 8px 13px;
+    border: 1px solid #b8d9df;
+    border-radius: 7px;
+    background: #fff;
+    color: #397f91;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-notification-read-button:hover {
+    background: #eaf5f7;
+}
+
+.admin-notification-read-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-notification-read-label {
+    display: inline-block;
+    margin-top: 14px;
+    color: #78918b;
+    font-size: 12px;
+}
+
+/* TRẠNG THÁI */
+
+.admin-notifications-feedback,
+.admin-notifications-alert {
+    margin-top: 25px;
+    padding: 17px;
+    border-radius: 9px;
+    font-size: 12px;
+}
+
+.admin-notifications-feedback {
+    background: #fff;
+    color: #788b92;
+}
+
+.admin-notifications-alert.error {
+    background: #fff1ef;
+    color: #b65c52;
+}
+
+.admin-notifications-empty {
+    margin-top: 27px;
+    padding: 50px 20px;
+    border: 1px solid #e8edef;
+    border-radius: 12px;
+    background: #fff;
+    text-align: center;
+}
+
+.admin-notifications-empty span {
+    font-size: 42px;
+}
+
+.admin-notifications-empty h3 {
+    margin-top: 12px;
+    color: #344b55;
+    font-size: 15px;
+}
+
+.admin-notifications-empty p {
+    margin-top: 8px;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .admin-notifications-header {
+        align-items: flex-start;
+    }
+
+    .admin-notifications-header h2 {
+        font-size: 18px;
+    }
+
+    .admin-notification-card {
+        padding: 16px;
+        gap: 12px;
+    }
+}

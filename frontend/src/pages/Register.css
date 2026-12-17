@@ -1,0 +1,73 @@
+.register-page {
+    align-items: flex-start;
+}
+
+.register-card {
+    width: min(100%, 560px);
+    margin: 15px 0;
+}
+
+.register-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 16px;
+}
+
+.register-full {
+    grid-column: 1 / -1;
+}
+
+.register-field input {
+    width: 100%;
+}
+
+.register-card .auth-field input,
+.register-card .auth-field select {
+    width: 100%;
+    height: 46px;
+    padding: 0 13px;
+    border: 1px solid #e1e9eb;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    color: #344b55;
+    font-family: inherit;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.register-card .auth-field input:focus,
+.register-card .auth-field select:focus {
+    border-color: #83abb5;
+    box-shadow: 0 0 0 3px rgba(107, 158, 170, 0.1);
+}
+
+.register-card .auth-field select {
+    cursor: pointer;
+}
+
+.register-login {
+    margin-top: 24px;
+    text-align: center;
+    color: #788b92;
+    font-size: 12px;
+}
+
+.register-login a {
+    color: #527f8a;
+    font-weight: 700;
+}
+
+.register-login a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .register-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .register-full {
+        grid-column: auto;
+    }
+}

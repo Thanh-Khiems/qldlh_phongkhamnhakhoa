@@ -1,0 +1,155 @@
+/* KHUNG CHUNG KHU VỰC BỆNH NHÂN */
+
+.patient-layout {
+    min-height: 100vh;
+    display: flex;
+    background: #f7f9fa;
+    color: #344b55;
+}
+
+/* SIDEBAR */
+
+.patient-sidebar {
+    width: 245px;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 19px;
+    background: #ffffff;
+    border-right: 1px solid #e8edef;
+    z-index: 10;
+}
+
+.patient-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 50px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #344b55;
+    text-decoration: none;
+}
+
+.patient-brand .brand-icon {
+    color: #ffffff;
+}
+
+.patient-brand .brand-highlight {
+    color: #6e9fdb;
+}
+
+.patient-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.menu-label {
+    margin-bottom: 12px;
+    padding-left: 12px;
+    color: #9aa9ae;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.patient-menu-item {
+    width: 100%;
+    padding: 13px 12px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #788b92;
+    text-align: left;
+    font-family: inherit;
+    font-size: 12px;
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.patient-menu-item:hover {
+    background: #f5f8f9;
+    color: #527f8a;
+}
+
+/* Mục đang được chọn */
+
+.patient-menu-item.active {
+    background: #edf4f6;
+    color: #527f8a;
+    font-weight: 700;
+}
+
+/* ĐĂNG XUẤT */
+
+.patient-logout {
+    margin-top: auto;
+    padding: 13px;
+    border: 1px solid #e8edef;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #788b92;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.patient-logout:hover {
+    color: #b65c52;
+    border-color: #e8c9c5;
+}
+
+/* KHU VỰC NỘI DUNG */
+
+.patient-main {
+    width: calc(100% - 245px);
+    min-height: 100vh;
+    margin-left: 245px;
+    padding: 32px 40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 680px) {
+    .patient-sidebar {
+        width: 72px;
+        padding: 22px 10px;
+    }
+
+    .patient-brand {
+        justify-content: center;
+        font-size: 0;
+        margin-bottom: 35px;
+    }
+
+    .patient-brand .brand-icon {
+        font-size: 21px;
+    }
+
+    .patient-menu-item {
+        font-size: 0;
+        text-align: center;
+        padding: 15px 5px;
+    }
+
+    .patient-menu-item::first-letter {
+        font-size: 12px;
+    }
+
+    .patient-logout {
+        font-size: 0;
+    }
+
+    .patient-main {
+        width: calc(100% - 72px);
+        margin-left: 72px;
+        padding: 22px 15px;
+    }
+}

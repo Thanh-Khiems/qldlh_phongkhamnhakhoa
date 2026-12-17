@@ -1,0 +1,207 @@
+/* KHUNG CHUNG */
+
+.doctor-layout {
+    min-height: 100vh;
+    display: flex;
+    background: #f7f9fa;
+    color: #344b55;
+}
+
+/* SIDEBAR */
+
+.doctor-sidebar {
+    width: 245px;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 19px;
+    background: #ffffff;
+    border-right: 1px solid #e8edef;
+    z-index: 10;
+}
+
+.doctor-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 50px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #344b55;
+    text-decoration: none;
+}
+
+.doctor-brand-icon {
+    color: #ffffff;
+}
+
+.doctor-brand-highlight {
+    color: #6e9fdb;
+}
+
+.doctor-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.doctor-menu-label {
+    margin-bottom: 12px;
+    padding-left: 12px;
+    color: #9aa9ae;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.doctor-menu-item {
+    width: 100%;
+    padding: 13px 12px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #788b92;
+    text-align: left;
+    font-family: inherit;
+    font-size: 12px;
+    display: block;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-menu-item:hover:not(:disabled) {
+    background: #f5f8f9;
+    color: #527f8a;
+}
+
+.doctor-menu-item.active {
+    background: #edf4f6;
+    color: #527f8a;
+    font-weight: 700;
+}
+
+.doctor-menu-item:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+/* ĐĂNG XUẤT */
+
+.doctor-logout {
+    margin-top: auto;
+    padding: 13px;
+    border: 1px solid #e8edef;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #788b92;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.doctor-logout:hover {
+    color: #b65c52;
+    border-color: #e8c9c5;
+}
+
+/* KHU VỰC NỘI DUNG */
+
+.doctor-main {
+    width: calc(100% - 245px);
+    min-height: 100vh;
+    margin-left: 245px;
+    padding: 32px 40px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .doctor-main {
+        padding: 28px 25px;
+    }
+}
+
+@media (max-width: 680px) {
+    .doctor-sidebar {
+        width: 72px;
+        padding: 22px 10px;
+    }
+
+    .doctor-brand {
+        justify-content: center;
+        font-size: 0;
+        margin-bottom: 35px;
+    }
+
+    .doctor-brand-icon {
+        font-size: 21px;
+    }
+
+    .doctor-menu-item {
+        font-size: 0;
+        text-align: center;
+        padding: 15px 5px;
+    }
+
+    .doctor-menu-item::first-letter {
+        font-size: 12px;
+    }
+
+    .doctor-logout {
+        font-size: 0;
+    }
+
+    .doctor-main {
+        width: calc(100% - 72px);
+        margin-left: 72px;
+        padding: 22px 15px;
+    }
+}
+
+/* LOGO NHAKHOA TRÊN SIDEBAR DOCTOR */
+.doctor-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 50px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #344b55;
+    text-decoration: none;
+}
+
+.doctor-brand-icon {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: #6e9fdb;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.doctor-brand-highlight {
+    color: #6e9fdb;
+}
+
+/* LOGO KHI SIDEBAR THU GỌN TRÊN MÀN HÌNH NHỎ */
+@media (max-width: 680px) {
+    .doctor-brand {
+        justify-content: center;
+        font-size: 0;
+        margin-bottom: 35px;
+    }
+
+    .doctor-brand-icon {
+        font-size: 21px;
+    }
+}

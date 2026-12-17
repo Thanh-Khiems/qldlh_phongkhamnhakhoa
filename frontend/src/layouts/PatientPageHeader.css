@@ -1,0 +1,204 @@
+/* =========================================
+   TIÊU ĐỀ DÙNG CHUNG CHO KHU VỰC PATIENT
+========================================= */
+
+/* Các trang chức năng căn trái */
+.patient-layout .patient-main .patient-topbar,
+.patient-layout .patient-main .patient-profile-header,
+.patient-layout .patient-main .my-appointments-heading,
+.patient-layout .patient-main .medical-records-heading,
+.patient-layout .patient-main .reviews-heading,
+.patient-layout .patient-main .notifications-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    padding-bottom: 24px;
+    margin-bottom: 26px;
+    border-bottom: 1px solid #e8edef;
+}
+
+/* Khối thông tin bên trái */
+.patient-layout .patient-main .patient-topbar>div:first-child,
+.patient-layout .patient-main .patient-profile-header>div:first-child,
+.patient-layout .patient-main .my-appointments-heading>div:first-child,
+.patient-layout .patient-main .medical-records-heading>div:first-child,
+.patient-layout .patient-main .reviews-heading>div:first-child,
+.patient-layout .patient-main .notifications-heading>div:first-child {
+    min-width: 0;
+    text-align: left;
+}
+
+/* Tiêu đề chính đồng nhất */
+.patient-layout .patient-main .patient-topbar h2,
+.patient-layout .patient-main .patient-profile-header h2,
+.patient-layout .patient-main .my-appointments-heading h1,
+.patient-layout .patient-main .medical-records-heading h1,
+.patient-layout .patient-main .reviews-heading h1,
+.patient-layout .patient-main .notifications-heading h1 {
+    margin: 0;
+    color: #294f5d;
+    font-size: 24px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+/* Mô tả dưới tiêu đề đồng nhất */
+.patient-layout .patient-main .patient-topbar p,
+.patient-layout .patient-main .patient-profile-header p,
+.patient-layout .patient-main .my-appointments-heading p,
+.patient-layout .patient-main .medical-records-heading p,
+.patient-layout .patient-main .reviews-heading p,
+.patient-layout .patient-main .notifications-heading p {
+    margin: 8px 0 0;
+    color: #788b92;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* Ẩn các dòng chữ nhỏ phía trên tiêu đề */
+.patient-layout .patient-main .booking-heading>.eyebrow,
+.patient-layout .patient-main .my-appointments-heading .eyebrow,
+.patient-layout .patient-main .medical-records-heading .medical-records-eyebrow,
+.patient-layout .patient-main .reviews-heading .reviews-eyebrow,
+.patient-layout .patient-main .notifications-heading .notifications-eyebrow {
+    display: none !important;
+}
+
+/* TRANG ĐẶT LỊCH KHÁM - ĐỒNG BỘ CĂN TRÁI */
+
+.patient-layout .patient-main .booking-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 26px;
+    padding: 0 0 24px;
+    border-bottom: 1px solid #e8edef;
+    text-align: left;
+}
+
+.patient-layout .patient-main .booking-heading h1 {
+    margin: 0;
+    color: #294f5d;
+    font-size: 24px;
+    font-weight: 750;
+    line-height: 1.4;
+    text-align: left;
+}
+
+.patient-layout .patient-main .booking-heading p {
+    max-width: none;
+    margin: 8px 0 0;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+@media (max-width: 700px) {
+    .patient-layout .patient-main .booking-heading h1 {
+        font-size: 22px;
+    }
+
+    .patient-layout .patient-main .booking-heading p {
+        font-size: 11px;
+    }
+}
+
+/* =========================================
+   CĂN CHỈNH CÁC NÚT BÊN PHẢI
+========================================= */
+
+/* Trang hồ sơ cá nhân */
+.patient-layout .patient-main .patient-profile-header-actions {
+    flex-shrink: 0;
+}
+
+/* Các nút quay lại hoặc đặt lịch mới */
+.patient-layout .patient-main .my-appointments-heading>a,
+.patient-layout .patient-main .medical-records-heading>a,
+.patient-layout .patient-main .reviews-heading>a {
+    flex-shrink: 0;
+}
+
+/* Khu vực thông tin tài khoản trên Tổng quan */
+.patient-layout .patient-main .patient-account {
+    flex-shrink: 0;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .patient-layout .patient-main .patient-topbar,
+    .patient-layout .patient-main .patient-profile-header,
+    .patient-layout .patient-main .my-appointments-heading,
+    .patient-layout .patient-main .medical-records-heading,
+    .patient-layout .patient-main .reviews-heading,
+    .patient-layout .patient-main .notifications-heading {
+        align-items: flex-start;
+        gap: 15px;
+        padding-bottom: 20px;
+        margin-bottom: 23px;
+    }
+
+    .patient-layout .patient-main .my-appointments-heading,
+    .patient-layout .patient-main .medical-records-heading,
+    .patient-layout .patient-main .reviews-heading {
+        flex-direction: column;
+    }
+
+    .patient-layout .patient-main .patient-topbar h2,
+    .patient-layout .patient-main .patient-profile-header h2,
+    .patient-layout .patient-main .my-appointments-heading h1,
+    .patient-layout .patient-main .medical-records-heading h1,
+    .patient-layout .patient-main .reviews-heading h1,
+    .patient-layout .patient-main .notifications-heading h1 {
+        font-size: 22px;
+    }
+
+    .patient-layout .patient-main .patient-topbar p,
+    .patient-layout .patient-main .patient-profile-header p,
+    .patient-layout .patient-main .my-appointments-heading p,
+    .patient-layout .patient-main .medical-records-heading p,
+    .patient-layout .patient-main .reviews-heading p,
+    .patient-layout .patient-main .notifications-heading p {
+        font-size: 11px;
+    }
+
+    .patient-layout .patient-main .booking-heading {
+        padding-bottom: 20px;
+        margin-bottom: 23px;
+    }
+
+    .patient-layout .patient-main .booking-heading h1 {
+        font-size: 24px;
+    }
+
+    .patient-layout .patient-main .booking-heading p {
+        max-width: 100%;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 430px) {
+
+    .patient-layout .patient-main .patient-topbar h2,
+    .patient-layout .patient-main .patient-profile-header h2,
+    .patient-layout .patient-main .my-appointments-heading h1,
+    .patient-layout .patient-main .medical-records-heading h1,
+    .patient-layout .patient-main .reviews-heading h1,
+    .patient-layout .patient-main .notifications-heading h1 {
+        font-size: 20px;
+    }
+
+    .patient-layout .patient-main .booking-heading h1 {
+        font-size: 22px;
+    }
+}

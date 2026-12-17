@@ -1,0 +1,1181 @@
+/* =========================================
+   TRANG QUẢN LÝ TÀI KHOẢN ADMIN
+========================================= */
+
+.admin-accounts-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    color: #344b55;
+    font-family: inherit;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.admin-accounts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.admin-accounts-eyebrow {
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.admin-accounts-header h2 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+.admin-accounts-header p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.admin-accounts-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* NÚT TẠO BÁC SĨ */
+
+.admin-create-account-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 40px;
+    padding: 10px 16px;
+    border: 1px solid #527f8a;
+    border-radius: 8px;
+    background: #527f8a;
+    color: #fff;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-create-account-button:hover {
+    border-color: #416d78;
+    background: #416d78;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   THÔNG BÁO
+========================================= */
+
+.admin-accounts-alert {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 17px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.admin-accounts-alert.error {
+    border: 1px solid #f0d2cf;
+    background: #fff8f7;
+    color: #b65c52;
+}
+
+.admin-accounts-alert.success {
+    border: 1px solid #d2e9dc;
+    background: #f5fbf7;
+    color: #438568;
+}
+
+.admin-accounts-alert button {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: currentColor;
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* =========================================
+   THỐNG KÊ TÀI KHOẢN
+========================================= */
+
+.admin-account-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 23px;
+}
+
+.admin-account-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+    padding: 17px 18px;
+    border: 1px solid #e6edef;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(35, 75, 90, 0.025);
+    transition: 0.2s ease;
+}
+
+.admin-account-stat-card:hover {
+    border-color: #d1e1e5;
+    box-shadow: 0 5px 16px rgba(35, 75, 90, 0.05);
+}
+
+.admin-account-stat-icon {
+    width: 43px;
+    height: 43px;
+    flex: 0 0 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    font-size: 19px;
+}
+
+.admin-account-stat-icon.total {
+    background: #edf4f6;
+}
+
+.admin-account-stat-icon.patient {
+    background: #edf6f1;
+}
+
+.admin-account-stat-icon.doctor {
+    background: #edf3fc;
+}
+
+.admin-account-stat-icon.inactive {
+    background: #f8f1ed;
+}
+
+.admin-account-stat-card>div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.admin-account-stat-card span {
+    color: #788b92;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.admin-account-stat-card strong {
+    color: #365866;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+/* =========================================
+   BIỂU MẪU TẠO BÁC SĨ
+========================================= */
+
+.admin-account-form-section {
+    margin-top: 24px;
+    padding: 25px;
+    border: 1px solid #e5edef;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(35, 75, 90, 0.03);
+}
+
+.admin-account-form-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.admin-account-form-heading>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.admin-account-form-heading h3 {
+    margin-top: 7px;
+    color: #344b55;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.admin-account-form-heading p {
+    margin-top: 7px;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* BỐ CỤC FORM */
+
+.admin-account-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 22px;
+}
+
+.admin-account-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.admin-account-form-group label {
+    color: #526a73;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.admin-account-form-group label span {
+    color: #c17c68;
+}
+
+.admin-account-form-group input,
+.admin-account-form-group select {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #344b55;
+    font-family: inherit;
+    font-size: 11px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.admin-account-form-group input::placeholder {
+    color: #a1adb2;
+}
+
+.admin-account-form-group input:hover,
+.admin-account-form-group select:hover {
+    border-color: #bfd2d8;
+}
+
+.admin-account-form-group input:focus,
+.admin-account-form-group select:focus {
+    border-color: #83b1bd;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.12);
+}
+
+.admin-account-form-group small {
+    color: #89999f;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.admin-account-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+/* NÚT FORM */
+
+.admin-account-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 23px;
+    padding-top: 18px;
+    border-top: 1px solid #edf1f2;
+}
+
+.admin-account-cancel-button,
+.admin-account-submit-button {
+    min-width: 120px;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-account-cancel-button {
+    border: 1px solid #dfe8eb;
+    background: #fff;
+    color: #788b92;
+}
+
+.admin-account-cancel-button:hover {
+    border-color: #c6d4d9;
+    background: #f7f9fa;
+}
+
+.admin-account-submit-button {
+    border: 1px solid #527f8a;
+    background: #527f8a;
+    color: #fff;
+}
+
+.admin-account-submit-button:hover {
+    border-color: #416d78;
+    background: #416d78;
+}
+
+.admin-account-cancel-button:disabled,
+.admin-account-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   KHUNG DANH SÁCH TÀI KHOẢN
+========================================= */
+
+.admin-accounts-section {
+    margin-top: 25px;
+    padding: 24px;
+    border: 1px solid #e6edef;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 13px rgba(35, 75, 90, 0.025);
+}
+
+.admin-accounts-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.admin-accounts-section-heading>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.admin-accounts-section-heading h3 {
+    margin-top: 7px;
+    color: #344b55;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.admin-accounts-section-heading p {
+    margin-top: 6px;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* NÚT LÀM MỚI */
+
+.admin-account-refresh-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+    padding: 9px 13px;
+    border: 1px solid #dce8ec;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-account-refresh-button:hover {
+    border-color: #a9c4ca;
+    background: #f4f8f9;
+}
+
+.admin-account-refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-account-refresh-button span {
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* =========================================
+   TÌM KIẾM VÀ BỘ LỌC
+========================================= */
+
+.admin-account-toolbar {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) 180px 180px auto;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    padding: 13px;
+    border: 1px solid #edf1f2;
+    border-radius: 9px;
+    background: #f9fbfc;
+}
+
+.admin-account-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 0 11px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    background: #fff;
+    transition: 0.2s ease;
+}
+
+.admin-account-search:focus-within {
+    border-color: #84b8c4;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.1);
+}
+
+.admin-account-search>span {
+    color: #83a0a8;
+    font-size: 19px;
+    line-height: 1;
+}
+
+.admin-account-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #48616c;
+    font-family: inherit;
+    font-size: 10px;
+}
+
+.admin-account-search input::placeholder {
+    color: #a1adb2;
+}
+
+.admin-account-search input::-webkit-search-cancel-button {
+    display: none;
+}
+
+.admin-account-search button {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 21px;
+    border: none;
+    border-radius: 50%;
+    background: #f0f4f5;
+    color: #788b92;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.admin-account-toolbar>select {
+    width: 100%;
+    min-width: 0;
+    min-height: 39px;
+    padding: 8px 10px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #607680;
+    font-family: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.admin-account-toolbar>select:focus {
+    border-color: #84b8c4;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.1);
+}
+
+.admin-account-clear-filter {
+    min-height: 38px;
+    padding: 8px 11px;
+    border: 1px solid #e2eaec;
+    border-radius: 7px;
+    background: #fff;
+    color: #71858d;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.admin-account-clear-filter:hover {
+    background: #f1f6f7;
+}
+
+.admin-account-result-count {
+    margin-bottom: 12px;
+    color: #89999f;
+    font-size: 10px;
+}
+
+.admin-account-result-count strong {
+    color: #527f8a;
+}
+
+/* =========================================
+   TRẠNG THÁI TẢI VÀ DANH SÁCH TRỐNG
+========================================= */
+
+.admin-accounts-feedback {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    min-height: 150px;
+    color: #89999f;
+    text-align: center;
+    font-size: 12px;
+}
+
+.admin-accounts-feedback span {
+    color: #6b9ba8;
+    font-size: 22px;
+}
+
+.admin-accounts-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 20px;
+    border: 1px dashed #e1eaec;
+    border-radius: 10px;
+    background: #fbfdfd;
+    text-align: center;
+}
+
+.admin-accounts-empty>span {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+    background: #edf5f7;
+    color: #729ba6;
+    font-size: 23px;
+}
+
+.admin-accounts-empty h3 {
+    margin: 0 0 8px;
+    color: #526a73;
+    font-size: 14px;
+}
+
+.admin-accounts-empty p {
+    margin: 0;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.admin-accounts-empty button {
+    margin-top: 15px;
+    padding: 9px 14px;
+    border: 1px solid #d5e6ea;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.admin-accounts-empty button:hover {
+    background: #f1f8fa;
+}
+
+/* =========================================
+   BẢNG TÀI KHOẢN
+========================================= */
+
+.admin-accounts-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e9eff1;
+    border-radius: 9px;
+}
+
+.admin-accounts-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-accounts-table thead {
+    background: #f5f8f9;
+}
+
+.admin-accounts-table th {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e8edef;
+    color: #71858d;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.admin-accounts-table td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #eef2f3;
+    color: #657b83;
+    font-size: 10px;
+    vertical-align: middle;
+}
+
+.admin-accounts-table tbody tr {
+    transition: background 0.18s ease;
+}
+
+.admin-accounts-table tbody tr:hover {
+    background: #f9fbfc;
+}
+
+.admin-accounts-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* THÔNG TIN NGƯỜI DÙNG */
+
+.admin-account-person {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 200px;
+}
+
+.admin-account-person-avatar {
+    width: 37px;
+    height: 37px;
+    flex: 0 0 37px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e0eaed;
+    border-radius: 50%;
+    background: #edf4f6;
+    color: #527f8a;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.admin-account-person-avatar.doctor {
+    background: #edf3fc;
+    color: #5d87bd;
+}
+
+.admin-account-person-avatar.patient {
+    background: #edf6f1;
+    color: #579777;
+}
+
+.admin-account-person-avatar.admin {
+    background: #f4f0fa;
+    color: #9279b3;
+}
+
+.admin-account-person-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.admin-account-person-info strong {
+    overflow: hidden;
+    color: #405963;
+    font-size: 11px;
+    font-weight: 750;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.admin-account-person-info>span {
+    overflow: hidden;
+    color: #819099;
+    font-size: 10px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.admin-account-person-info small {
+    overflow: hidden;
+    color: #5e8c98;
+    font-size: 9px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.admin-account-phone,
+.admin-account-created {
+    color: #71858d;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+/* NHÃN VAI TRÒ */
+
+.admin-account-role {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-account-role.patient {
+    background: #edf4f6;
+    color: #668b96;
+}
+
+.admin-account-role.doctor {
+    background: #edf3fc;
+    color: #5d87bd;
+}
+
+.admin-account-role.admin {
+    background: #f4f0fa;
+    color: #9279b3;
+}
+
+/* NHÃN TRẠNG THÁI */
+
+.admin-account-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-account-status::before {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    content: "";
+}
+
+.admin-account-status.active {
+    background: #eef8f2;
+    color: #579777;
+}
+
+.admin-account-status.inactive {
+    background: #fff3f1;
+    color: #c77c70;
+}
+
+/* =========================================
+   CÁC THAO TÁC TÀI KHOẢN
+========================================= */
+
+.admin-account-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px;
+    min-width: 190px;
+}
+
+.admin-account-action {
+    padding: 6px 8px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.18s ease;
+    white-space: nowrap;
+}
+
+.admin-account-action.edit {
+    border-color: #d5e5e9;
+    background: #f2f8fa;
+    color: #477c89;
+}
+
+.admin-account-action.edit:hover {
+    border-color: #b7d5dc;
+    background: #e8f3f6;
+}
+
+.admin-account-action.lock {
+    border-color: #efdfc9;
+    background: #fdf8f0;
+    color: #a77e43;
+}
+
+.admin-account-action.lock:hover {
+    border-color: #e6cfaa;
+    background: #faf0df;
+}
+
+.admin-account-action.unlock {
+    border-color: #d5e9dc;
+    background: #f1f8f4;
+    color: #568875;
+}
+
+.admin-account-action.unlock:hover {
+    border-color: #b9dcc8;
+    background: #e8f4ed;
+}
+
+.admin-account-action.delete {
+    border-color: #f0d9d6;
+    background: #fff7f6;
+    color: #b65c52;
+}
+
+.admin-account-action.delete:hover {
+    border-color: #e9c4bf;
+    background: #fbecea;
+}
+
+.admin-account-action:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.admin-account-protected {
+    display: inline-flex;
+    padding: 6px 8px;
+    border-radius: 6px;
+    background: #f4f0fa;
+    color: #9279b3;
+    font-size: 9px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+/* =========================================
+   MODAL CHỈNH SỬA
+========================================= */
+
+.admin-account-modal-overlay {
+    position: fixed;
+    z-index: 1200;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(25, 45, 53, 0.38);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.admin-account-edit-modal {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 720px;
+    max-height: 90vh;
+    overflow: hidden;
+    border: 1px solid #e5edef;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(20, 45, 55, 0.2);
+    animation: adminAccountModalIn 0.2s ease;
+}
+
+.admin-account-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px 25px;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.admin-account-modal-header>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.admin-account-modal-header h3 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 18px;
+}
+
+.admin-account-modal-header p {
+    margin-top: 6px;
+    color: #89999f;
+    font-size: 10px;
+}
+
+.admin-account-modal-close {
+    width: 35px;
+    height: 35px;
+    flex: 0 0 35px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f6;
+    color: #607680;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-account-modal-close:hover {
+    background: #e6eff1;
+}
+
+.admin-account-modal-close:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-account-edit-content {
+    overflow-y: auto;
+    padding: 22px 25px;
+}
+
+.admin-account-edit-section+.admin-account-edit-section {
+    margin-top: 25px;
+    padding-top: 21px;
+    border-top: 1px solid #edf1f2;
+}
+
+.admin-account-edit-section h4 {
+    margin-bottom: 15px;
+    color: #405963;
+    font-size: 13px;
+}
+
+.admin-account-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px 25px;
+    border-top: 1px solid #edf1f2;
+}
+
+@keyframes adminAccountModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+    .admin-account-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-account-toolbar {
+        grid-template-columns: minmax(200px, 1fr) 1fr 1fr;
+    }
+
+    .admin-account-clear-filter {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 760px) {
+    .admin-accounts-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-accounts-header-actions {
+        width: 100%;
+    }
+
+    .admin-create-account-button {
+        width: 100%;
+    }
+
+    .admin-accounts-section-heading {
+        align-items: flex-start;
+    }
+
+    .admin-account-toolbar {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .admin-account-search {
+        grid-column: 1 / -1;
+    }
+
+    .admin-account-clear-filter {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-accounts-header h2 {
+        font-size: 21px;
+    }
+
+    .admin-accounts-header p {
+        max-width: 310px;
+        font-size: 11px;
+    }
+
+    .admin-account-stats {
+        gap: 9px;
+    }
+
+    .admin-account-stat-card {
+        gap: 9px;
+        padding: 13px 11px;
+    }
+
+    .admin-account-stat-icon {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+        font-size: 16px;
+    }
+
+    .admin-account-stat-card span {
+        font-size: 9px;
+    }
+
+    .admin-account-stat-card strong {
+        font-size: 21px;
+    }
+
+    .admin-account-form-section,
+    .admin-accounts-section {
+        padding: 18px 15px;
+    }
+
+    .admin-account-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .admin-account-form-group.full-width {
+        grid-column: auto;
+    }
+
+    .admin-account-form-actions,
+    .admin-account-modal-footer {
+        flex-direction: column-reverse;
+    }
+
+    .admin-account-cancel-button,
+    .admin-account-submit-button {
+        width: 100%;
+    }
+
+    .admin-accounts-section-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .admin-account-refresh-button {
+        width: 100%;
+    }
+
+    .admin-account-toolbar {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .admin-account-search,
+    .admin-account-clear-filter {
+        grid-column: auto;
+    }
+
+    .admin-account-toolbar>select {
+        min-height: 41px;
+    }
+
+    .admin-account-modal-overlay {
+        padding: 10px;
+    }
+
+    .admin-account-modal-header,
+    .admin-account-edit-content {
+        padding: 18px;
+    }
+
+    .admin-account-modal-footer {
+        padding: 13px 18px;
+    }
+}
+
+@media (max-width: 390px) {
+    .admin-account-stat-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-account-stat-card>div:last-child {
+        gap: 3px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .admin-account-stat-card,
+    .admin-account-action,
+    .admin-create-account-button,
+    .admin-account-edit-modal {
+        transition: none;
+        animation: none;
+    }
+}

@@ -1,0 +1,376 @@
+/* TRANG THÔNG TIN CÁ NHÂN */
+
+.patient-profile-page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    color: #344b55;
+    font-family: inherit;
+}
+
+/* HEADER */
+
+.patient-profile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.patient-profile-header h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.patient-profile-header p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 12px;
+}
+
+.patient-profile-avatar {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #eaf3f5;
+    color: #527f8a;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+/* CÁC KHUNG THÔNG TIN */
+
+.patient-profile-section {
+    margin-top: 24px;
+    padding: 25px;
+    border: 1px solid #e7edef;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.035);
+}
+
+.patient-profile-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 23px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.patient-profile-section-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #edf4f6;
+    font-size: 18px;
+}
+
+.patient-profile-section-heading h3 {
+    margin: 0;
+    color: #405963;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.patient-profile-section-heading p {
+    margin-top: 6px;
+    color: #89999f;
+    font-size: 11px;
+}
+
+/* THÔNG TIN CHI TIẾT */
+
+.patient-profile-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 30px;
+}
+
+.patient-profile-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.patient-profile-info-item span {
+    color: #89999f;
+    font-size: 11px;
+}
+
+.patient-profile-info-item strong {
+    color: #405963;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.patient-profile-full {
+    grid-column: 1 / -1;
+}
+
+/* GHI CHÚ SỨC KHỎE */
+
+.patient-profile-medical-note {
+    min-height: 65px;
+    padding: 16px;
+    border: 1px solid #eaf0f2;
+    border-radius: 8px;
+    background: #f9fbfc;
+    color: #657b83;
+    font-size: 12px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* TRẠNG THÁI TẢI VÀ LỖI */
+
+.patient-profile-feedback {
+    margin-top: 25px;
+    padding: 30px;
+    border: 1px solid #e7edef;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #788b92;
+    text-align: center;
+    font-size: 12px;
+}
+
+.patient-profile-alert {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 22px;
+    padding: 13px 16px;
+    border: 1px solid #f0d2cf;
+    border-radius: 8px;
+    background: #fff8f7;
+    color: #b65c52;
+    font-size: 12px;
+}
+
+.patient-profile-alert button {
+    padding: 7px 12px;
+    border: 1px solid #e8c9c5;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #b65c52;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .patient-profile-section {
+        padding: 19px 16px;
+    }
+
+    .patient-profile-info-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .patient-profile-full {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 420px) {
+    .patient-profile-header h2 {
+        font-size: 19px;
+    }
+
+    .patient-profile-alert {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* =========================================
+   CHỈNH SỬA THÔNG TIN CÁ NHÂN
+========================================= */
+
+.patient-profile-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.patient-profile-edit-button {
+    padding: 11px 16px;
+    border: 1px solid #dce8ec;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.patient-profile-edit-button:hover {
+    border-color: #9ebdc5;
+    background: #f3f8f9;
+}
+
+/* FORM */
+
+.patient-profile-edit-form {
+    width: 100%;
+}
+
+.patient-profile-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 25px;
+}
+
+.patient-profile-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.patient-profile-form-group.full {
+    grid-column: 1 / -1;
+}
+
+.patient-profile-form-group label {
+    color: #526a73;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.patient-profile-form-group input,
+.patient-profile-form-group select {
+    width: 100%;
+    min-height: 43px;
+    padding: 11px 13px;
+    border: 1px solid #e1e9ec;
+    border-radius: 7px;
+    outline: none;
+    background: #ffffff;
+    color: #344b55;
+    font-family: inherit;
+    font-size: 12px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.patient-profile-form-group input:focus,
+.patient-profile-form-group select:focus {
+    border-color: #83acd9;
+    box-shadow: 0 0 0 3px rgba(110, 159, 219, 0.12);
+}
+
+.patient-profile-form-group input::placeholder {
+    color: #b1bdc1;
+}
+
+/* NÚT LƯU VÀ HỦY */
+
+.patient-profile-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 11px;
+    margin-top: 25px;
+    padding-top: 19px;
+    border-top: 1px solid #edf1f2;
+}
+
+.patient-profile-cancel-button,
+.patient-profile-save-button {
+    min-width: 125px;
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.patient-profile-cancel-button {
+    border: 1px solid #e1e9ec;
+    background: #ffffff;
+    color: #788b92;
+}
+
+.patient-profile-cancel-button:hover {
+    background: #f5f8f9;
+}
+
+.patient-profile-save-button {
+    border: 1px solid #6e9fdb;
+    background: #6e9fdb;
+    color: #ffffff;
+}
+
+.patient-profile-save-button:hover {
+    border-color: #588bc9;
+    background: #588bc9;
+}
+
+.patient-profile-cancel-button:disabled,
+.patient-profile-save-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* THÔNG BÁO */
+
+.patient-profile-alert.success {
+    border-color: #d2e9dc;
+    background: #f5fbf7;
+    color: #438568;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+    .patient-profile-header-actions {
+        align-items: flex-end;
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .patient-profile-edit-button {
+        padding: 9px 11px;
+        font-size: 10px;
+    }
+
+    .patient-profile-form-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .patient-profile-form-group.full {
+        grid-column: auto;
+    }
+
+    .patient-profile-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .patient-profile-cancel-button,
+    .patient-profile-save-button {
+        width: 100%;
+    }
+}

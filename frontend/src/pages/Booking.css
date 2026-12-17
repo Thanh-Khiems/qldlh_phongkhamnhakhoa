@@ -1,0 +1,962 @@
+/* =========================================
+   TRANG ĐẶT LỊCH KHÁM
+========================================= */
+
+.booking-page {
+    min-height: 100vh;
+    padding: 45px 22px 65px;
+    background: #f7fafb;
+}
+
+.booking-container {
+    width: min(1150px, 100%);
+    margin: 0 auto;
+}
+
+/* TIÊU ĐỀ */
+
+.booking-heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.booking-heading .eyebrow {
+    color: #6e9fdb;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.booking-heading h1 {
+    margin-top: 10px;
+    color: #344b55;
+    font-size: clamp(25px, 4vw, 33px);
+    font-weight: 800;
+}
+
+.booking-heading p {
+    margin-top: 10px;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   KHUNG NỘI DUNG
+========================================= */
+
+.booking-panel {
+    margin-bottom: 22px;
+    padding: 25px;
+    border: 1px solid #e8edef;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(52, 75, 85, 0.025);
+}
+
+.booking-panel>h2,
+.booking-panel-heading h2,
+.booking-calendar-heading h2 {
+    margin: 0;
+    color: #344b55;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.booking-panel-heading,
+.booking-calendar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.booking-panel-heading p,
+.booking-calendar-heading p {
+    margin-top: 7px;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   CHỌN DỊCH VỤ VÀ BÁC SĨ
+========================================= */
+
+.booking-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 22px;
+}
+
+.booking-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.booking-field label {
+    color: #526a73;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.booking-field label span {
+    color: #c77c70;
+}
+
+.booking-field input,
+.booking-field select,
+.booking-field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #e1e9ec;
+    border-radius: 7px;
+    outline: none;
+    background: #ffffff;
+    color: #344b55;
+    font-family: inherit;
+    font-size: 12px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.booking-field input,
+.booking-field select {
+    min-height: 43px;
+}
+
+.booking-field textarea {
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.booking-field input:focus,
+.booking-field select:focus,
+.booking-field textarea:focus {
+    border-color: #83acd9;
+    box-shadow: 0 0 0 3px rgba(110, 159, 219, 0.1);
+}
+
+.booking-field input:disabled,
+.booking-field select:disabled {
+    background: #f3f6f7;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   LỊCH TUẦN / THÁNG
+========================================= */
+
+.booking-calendar-panel {
+    overflow: hidden;
+}
+
+.booking-calendar-heading {
+    align-items: flex-start;
+}
+
+.booking-view-switch {
+    display: flex;
+    flex-shrink: 0;
+    padding: 4px;
+    border: 1px solid #e7edef;
+    border-radius: 8px;
+    background: #f6f9fa;
+}
+
+.booking-view-switch button {
+    min-width: 65px;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #788b92;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.booking-view-switch button.active {
+    background: #ffffff;
+    color: #527f8a;
+    box-shadow: 0 1px 4px rgba(52, 75, 85, 0.1);
+}
+
+.booking-view-switch button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* THANH ĐIỀU HƯỚNG TUẦN / THÁNG */
+
+.booking-calendar-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    margin: 20px 0;
+    padding: 13px;
+    border: 1px solid #edf1f2;
+    border-radius: 8px;
+    background: #fafcfc;
+}
+
+.booking-calendar-toolbar>strong {
+    min-width: 190px;
+    color: #405963;
+    font-size: 12px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.booking-period-arrow {
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e1e9ec;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #527f8a;
+    font-size: 23px;
+    line-height: 1;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.booking-period-arrow:hover:not(:disabled) {
+    border-color: #a9c4ca;
+    background: #edf4f6;
+}
+
+.booking-today-button {
+    padding: 8px 12px;
+    border: 1px solid #dce8ec;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.booking-today-button:hover:not(:disabled) {
+    background: #edf4f6;
+}
+
+.booking-period-arrow:disabled,
+.booking-today-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* CHÚ THÍCH TRẠNG THÁI */
+
+.booking-legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    margin: 0 0 19px;
+}
+
+.booking-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #788b92;
+    font-size: 10px;
+}
+
+.booking-legend i {
+    width: 8px;
+    height: 8px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.available-dot {
+    background: #6ba58a;
+}
+
+.booked-dot {
+    background: #c77c70;
+}
+
+.locked-dot {
+    background: #d3a15f;
+}
+
+/* TẢI DỮ LIỆU */
+
+.booking-feedback {
+    padding: 30px 15px;
+    color: #89999f;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* =========================================
+   CHẾ ĐỘ XEM THEO TUẦN
+========================================= */
+
+.booking-week-view {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.booking-day-section {
+    padding: 17px;
+    border: 1px solid #edf1f2;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.booking-day-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.booking-day-heading h3 {
+    margin: 0;
+    color: #405963;
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: capitalize;
+}
+
+.booking-day-heading>span {
+    color: #89999f;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   THẺ LỊCH CỦA BÁC SĨ
+========================================= */
+
+.booking-schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-doctor-card {
+    padding: 17px;
+    border: 1px solid #e8edef;
+    border-radius: 9px;
+    background: #fbfdfd;
+}
+
+.booking-doctor-info {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.booking-doctor-info h3 {
+    margin: 0;
+    color: #344b55;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.booking-doctor-info p {
+    margin-top: 6px;
+    color: #527f8a;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.booking-doctor-info>div:first-child>span {
+    display: block;
+    margin-top: 6px;
+    color: #89999f;
+    font-size: 10px;
+}
+
+.booking-shift {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+    padding: 7px 10px;
+    border-radius: 7px;
+    background: #edf4f6;
+    color: #527f8a;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+.booking-shift small {
+    color: #788b92;
+    font-size: 9px;
+    font-weight: 500;
+}
+
+/* =========================================
+   CÁC KHUNG GIỜ
+========================================= */
+
+.booking-slot-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 16px;
+}
+
+.booking-slot {
+    min-width: 105px;
+    min-height: 47px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 7px 11px;
+    border: 1px solid #cbdde1;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.booking-slot.available:hover:not(:disabled) {
+    border-color: #6e9fdb;
+    background: #edf4fc;
+    transform: translateY(-1px);
+}
+
+.booking-slot.selected {
+    border-color: #6e9fdb;
+    background: #edf4fc;
+}
+
+.booking-slot small {
+    color: inherit;
+    font-size: 9px;
+    font-weight: 650;
+}
+
+.booking-slot.unavailable,
+.booking-slot:disabled {
+    border-color: #e9edef;
+    background: #f1f3f4;
+    color: #9aa6aa;
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+.booking-slot.unavailable small {
+    color: #a1abad;
+}
+
+/* NGÀY KHÔNG CÓ LỊCH */
+
+.booking-no-schedule {
+    padding: 18px;
+    border: 1px dashed #e1e9ec;
+    border-radius: 8px;
+    background: #fafcfc;
+    color: #9aa9ae;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* =========================================
+   CHẾ ĐỘ XEM THEO THÁNG
+========================================= */
+
+.booking-month-view {
+    width: 100%;
+}
+
+.booking-month-weekdays,
+.booking-month-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.booking-month-weekdays {
+    margin-bottom: 7px;
+}
+
+.booking-month-weekdays>div {
+    padding: 10px 3px;
+    color: #788b92;
+    font-size: 10px;
+    font-weight: 750;
+    text-align: center;
+}
+
+.booking-month-grid {
+    gap: 6px;
+}
+
+.booking-month-day {
+    min-width: 0;
+    min-height: 82px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 10px 8px;
+    border: 1px solid #e8edef;
+    border-radius: 8px;
+    background: #ffffff;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.booking-month-day:hover:not(:disabled) {
+    border-color: #9ebdc5;
+    background: #f5f9fa;
+}
+
+.booking-month-day.selected {
+    border-color: #6e9fdb;
+    background: #eff5fc;
+    box-shadow: 0 0 0 1px rgba(110, 159, 219, 0.12);
+}
+
+.booking-month-day>strong {
+    color: #405963;
+    font-size: 12px;
+}
+
+.booking-month-day>small {
+    color: #a0aaae;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.booking-month-day>small.has-slots {
+    color: #579777;
+    font-weight: 750;
+}
+
+.booking-month-day>small.no-slots {
+    color: #bd8d67;
+}
+
+.booking-month-day.outside-month {
+    border-color: transparent;
+    background: #f8fafb;
+    opacity: 0.35;
+    cursor: default;
+}
+
+.booking-month-day:disabled {
+    cursor: not-allowed;
+}
+
+/* CHI TIẾT NGÀY ĐƯỢC CHỌN */
+
+.booking-month-details {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #edf1f2;
+}
+
+.booking-month-details>.booking-day-heading {
+    margin-bottom: 17px;
+}
+
+/* GHI CHÚ CUỐI LỊCH */
+
+.booking-calendar-note {
+    margin-top: 19px;
+    padding-top: 14px;
+    border-top: 1px solid #edf1f2;
+    color: #89999f;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   XÁC NHẬN KHUNG GIỜ ĐÃ GIỮ
+========================================= */
+
+.selected-slot-info {
+    margin-top: 20px;
+    margin-bottom: 22px;
+    padding: 17px;
+    border: 1px solid #e5edf0;
+    border-radius: 9px;
+    background: #f7fafb;
+}
+
+.selected-slot-info p {
+    margin-bottom: 10px;
+    color: #667d86;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.selected-slot-info p:last-child {
+    margin-bottom: 0;
+}
+
+.selected-slot-info strong {
+    color: #405963;
+}
+
+.booking-countdown strong {
+    color: #b77c48;
+    font-size: 15px;
+}
+
+.booking-note-field {
+    margin-top: 20px;
+}
+
+/* TIỀN CỌC */
+
+.booking-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 23px;
+    padding: 17px 0;
+    border-top: 1px solid #e8edef;
+    color: #788b92;
+    font-size: 11px;
+}
+
+.booking-total strong,
+.deposit-price {
+    color: #527f8a;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+/* NÚT XÁC NHẬN */
+
+.booking-search-button {
+    width: 100%;
+    min-height: 45px;
+    margin-top: 22px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #6e9fdb;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.booking-search-button:hover:not(:disabled) {
+    background: #588bc9;
+}
+
+.booking-search-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   THÔNG BÁO
+========================================= */
+
+.booking-message,
+.booking-error {
+    margin: 15px 0;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.booking-message {
+    border: 1px solid #d5e8df;
+    background: #f3faf6;
+    color: #527f6a;
+}
+
+.booking-error {
+    border: 1px solid #f0d5d2;
+    background: #fff7f6;
+    color: #b65c52;
+}
+
+/* =========================================
+   KẾT QUẢ TẠO LỊCH HẸN
+========================================= */
+
+.booking-result {
+    width: min(600px, 100%);
+    margin: 35px auto;
+    padding: 35px;
+    border: 1px solid #e8edef;
+    border-radius: 14px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(57, 91, 101, 0.06);
+}
+
+.booking-result-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    background: #eaf4ef;
+    color: #5b9679;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.booking-result h1 {
+    margin-bottom: 12px;
+    color: #344b55;
+    font-size: 24px;
+}
+
+.booking-result>p {
+    color: #788b92;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.booking-result-details {
+    margin-top: 25px;
+    padding: 18px;
+    border-radius: 9px;
+    background: #f5f8f9;
+    text-align: left;
+}
+
+.booking-result-details>div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e5edef;
+}
+
+.booking-result-details>div:last-child {
+    border-bottom: none;
+}
+
+.booking-result-details span {
+    color: #788b92;
+    font-size: 10px;
+}
+
+.booking-result-details strong {
+    max-width: 60%;
+    overflow-wrap: anywhere;
+    color: #344b55;
+    text-align: right;
+    font-size: 10px;
+}
+
+.booking-pending-note {
+    margin-top: 18px !important;
+    color: #b77c48 !important;
+    font-weight: 700;
+}
+
+.booking-back-button {
+    display: inline-flex;
+    justify-content: center;
+    margin-top: 22px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: #6e9fdb;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.booking-back-button:hover {
+    background: #588bc9;
+}
+
+.booking-result-footer {
+    margin-top: 17px;
+}
+
+.booking-footer-link {
+    color: #788b92;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.booking-footer-link:hover {
+    color: #527f8a;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+    .booking-calendar-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .booking-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .booking-month-day {
+        min-height: 72px;
+    }
+}
+
+@media (max-width: 600px) {
+    .booking-page {
+        padding: 30px 12px 45px;
+    }
+
+    .booking-panel {
+        padding: 19px 14px;
+    }
+
+    .booking-heading {
+        margin-bottom: 23px;
+    }
+
+    .booking-form-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .booking-calendar-toolbar {
+        flex-wrap: wrap;
+        gap: 9px;
+        padding: 11px 7px;
+    }
+
+    .booking-calendar-toolbar>strong {
+        min-width: 145px;
+        flex: 1;
+        font-size: 10px;
+    }
+
+    .booking-calendar-heading {
+        gap: 13px;
+    }
+
+    .booking-view-switch {
+        width: 100%;
+    }
+
+    .booking-view-switch button {
+        flex: 1;
+    }
+
+    .booking-day-section {
+        padding: 12px;
+    }
+
+    .booking-doctor-card {
+        padding: 13px 11px;
+    }
+
+    .booking-slot-list {
+        gap: 7px;
+    }
+
+    .booking-slot {
+        min-width: 95px;
+        padding: 7px;
+        font-size: 9px;
+    }
+
+    .booking-month-weekdays>div {
+        padding: 8px 1px;
+        font-size: 8px;
+    }
+
+    .booking-month-grid {
+        gap: 3px;
+    }
+
+    .booking-month-day {
+        min-height: 61px;
+        gap: 6px;
+        padding: 7px 4px;
+        border-radius: 6px;
+    }
+
+    .booking-month-day>strong {
+        font-size: 10px;
+    }
+
+    .booking-month-day>small {
+        font-size: 7px;
+    }
+
+    .booking-legend {
+        gap: 12px;
+    }
+
+    .booking-legend span {
+        font-size: 9px;
+    }
+
+    .booking-total {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .booking-result {
+        padding: 25px 17px;
+    }
+
+    .booking-result-details>div {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .booking-result-details strong {
+        max-width: 100%;
+        text-align: left;
+    }
+}
+
+@media (max-width: 380px) {
+    .booking-month-weekdays>div {
+        font-size: 7px;
+    }
+
+    .booking-month-day {
+        min-height: 55px;
+        padding: 5px 3px;
+    }
+
+    .booking-month-day>small {
+        font-size: 6px;
+    }
+
+    .booking-calendar-toolbar>strong {
+        min-width: 115px;
+    }
+}

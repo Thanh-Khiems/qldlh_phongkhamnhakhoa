@@ -1,0 +1,24 @@
+
+# Dependencies
+**/node_modules/
+
+# Environment variables - khong dua len GitHub
+.env
+.env.*
+!.env.example
+
+# Build files
+**/dist/
+**/build/
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp

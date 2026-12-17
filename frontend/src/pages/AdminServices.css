@@ -1,0 +1,1013 @@
+/* =========================================
+   TRANG QUẢN LÝ DỊCH VỤ
+========================================= */
+
+.admin-services-page {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    color: #344b55;
+    font-family: inherit;
+}
+
+/* HEADER */
+
+.admin-services-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.admin-services-eyebrow {
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.admin-services-header h2 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 23px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+.admin-services-header p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.admin-service-create-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    min-height: 40px;
+    padding: 10px 16px;
+    border: 1px solid #527f8a;
+    border-radius: 8px;
+    background: #527f8a;
+    color: #fff;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-service-create-button:hover {
+    border-color: #416d78;
+    background: #416d78;
+    transform: translateY(-1px);
+}
+
+.admin-service-create-button span {
+    font-size: 18px;
+    line-height: 1;
+}
+
+/* THỐNG KÊ */
+
+.admin-services-overview {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 23px;
+}
+
+.admin-service-overview-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+    padding: 18px 20px;
+    border: 1px solid #e6edef;
+    border-radius: 11px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(35, 75, 90, 0.025);
+    transition: 0.2s ease;
+}
+
+.admin-service-overview-card:hover {
+    border-color: #d1e1e5;
+    box-shadow: 0 5px 16px rgba(35, 75, 90, 0.05);
+}
+
+.admin-service-overview-icon {
+    width: 43px;
+    height: 43px;
+    flex: 0 0 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.admin-service-overview-icon.total {
+    background: #edf4f6;
+}
+
+.admin-service-overview-icon.active {
+    background: #eaf5f0;
+    color: #568875;
+}
+
+.admin-service-overview-icon.inactive {
+    background: #f4f1ee;
+    color: #9a8170;
+}
+
+.admin-service-overview-card>div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.admin-service-overview-card span {
+    color: #788b92;
+    font-size: 11px;
+}
+
+.admin-service-overview-card strong {
+    color: #365866;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+/* THÔNG BÁO */
+
+.admin-services-alert {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 17px;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.admin-services-alert.error {
+    border: 1px solid #f0d2cf;
+    background: #fff8f7;
+    color: #b65c52;
+}
+
+.admin-services-alert.success {
+    border: 1px solid #d2e9dc;
+    background: #f5fbf7;
+    color: #438568;
+}
+
+.admin-services-alert button {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 22px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: currentColor;
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* =========================================
+   BIỂU MẪU THÊM / SỬA
+========================================= */
+
+.admin-service-form-section {
+    margin-top: 23px;
+    padding: 25px;
+    border: 1px solid #e5edef;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(35, 75, 90, 0.03);
+    animation: adminServiceFormIn 0.2s ease;
+}
+
+.admin-service-form-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 22px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.admin-service-form-heading>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.admin-service-form-heading h3 {
+    margin-top: 7px;
+    color: #344b55;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.admin-service-form-heading p {
+    margin-top: 7px;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.admin-service-form-close {
+    width: 33px;
+    height: 33px;
+    flex: 0 0 33px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f6;
+    color: #607680;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-service-form-close:hover {
+    background: #e6eff1;
+}
+
+.admin-service-form-close:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-service-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 22px;
+}
+
+.admin-service-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.admin-service-form-group.full {
+    grid-column: 1 / -1;
+}
+
+.admin-service-form-group label {
+    color: #526a73;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.admin-service-form-group label span {
+    color: #c17c68;
+}
+
+.admin-service-form-group input,
+.admin-service-form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #344b55;
+    font-family: inherit;
+    font-size: 11px;
+    box-sizing: border-box;
+    transition: 0.2s ease;
+}
+
+.admin-service-form-group input {
+    min-height: 42px;
+}
+
+.admin-service-form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.admin-service-form-group input::placeholder,
+.admin-service-form-group textarea::placeholder {
+    color: #a1adb2;
+}
+
+.admin-service-form-group input:hover,
+.admin-service-form-group textarea:hover {
+    border-color: #c6d8dd;
+}
+
+.admin-service-form-group input:focus,
+.admin-service-form-group textarea:focus {
+    border-color: #83b1bd;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.12);
+}
+
+.admin-service-form-group small {
+    color: #89999f;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.admin-service-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #edf1f2;
+}
+
+.admin-service-cancel-button,
+.admin-service-submit-button {
+    min-width: 125px;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-service-cancel-button {
+    border: 1px solid #dfe8eb;
+    background: #fff;
+    color: #788b92;
+}
+
+.admin-service-cancel-button:hover {
+    border-color: #c6d4d9;
+    background: #f6f9fa;
+}
+
+.admin-service-submit-button {
+    border: 1px solid #527f8a;
+    background: #527f8a;
+    color: #fff;
+}
+
+.admin-service-submit-button:hover {
+    border-color: #416d78;
+    background: #416d78;
+}
+
+.admin-service-cancel-button:disabled,
+.admin-service-submit-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   DANH SÁCH DỊCH VỤ
+========================================= */
+
+.admin-services-section {
+    margin-top: 25px;
+    padding: 24px;
+    border: 1px solid #e6edef;
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 3px 13px rgba(35, 75, 90, 0.025);
+}
+
+.admin-services-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.admin-services-section-heading>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.admin-services-section-heading h3 {
+    margin-top: 7px;
+    color: #344b55;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.admin-services-section-heading p {
+    margin-top: 6px;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* NÚT LÀM MỚI */
+
+.admin-services-refresh-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+    padding: 9px 13px;
+    border: 1px solid #dce8ec;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-services-refresh-button:hover {
+    border-color: #a9c4ca;
+    background: #f4f8f9;
+}
+
+.admin-services-refresh-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-services-refresh-button span {
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* =========================================
+   TÌM KIẾM VÀ LỌC
+========================================= */
+
+.admin-services-toolbar {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) 190px auto;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 17px;
+    padding: 12px;
+    border: 1px solid #edf1f2;
+    border-radius: 9px;
+    background: #f9fbfc;
+}
+
+.admin-service-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 0 11px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    background: #fff;
+    transition: 0.2s ease;
+}
+
+.admin-service-search:focus-within {
+    border-color: #84b8c4;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.1);
+}
+
+.admin-service-search>span {
+    color: #83a0a8;
+    font-size: 19px;
+    line-height: 1;
+}
+
+.admin-service-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #48616c;
+    font-family: inherit;
+    font-size: 10px;
+}
+
+.admin-service-search input::placeholder {
+    color: #a1adb2;
+}
+
+.admin-service-search input::-webkit-search-cancel-button {
+    display: none;
+}
+
+.admin-service-search button {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 21px;
+    border: none;
+    border-radius: 50%;
+    background: #f0f4f5;
+    color: #788b92;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.admin-services-toolbar>select {
+    width: 100%;
+    min-width: 0;
+    min-height: 39px;
+    padding: 8px 10px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #607680;
+    font-family: inherit;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.admin-services-toolbar>select:focus {
+    border-color: #84b8c4;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.1);
+}
+
+.admin-service-clear-filter {
+    min-height: 38px;
+    padding: 8px 11px;
+    border: 1px solid #e2eaec;
+    border-radius: 7px;
+    background: #fff;
+    color: #71858d;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.admin-service-clear-filter:hover {
+    background: #f1f6f7;
+}
+
+.admin-services-result-count {
+    margin-bottom: 13px;
+    color: #89999f;
+    font-size: 10px;
+}
+
+.admin-services-result-count strong {
+    color: #527f8a;
+}
+
+/* =========================================
+   TRẠNG THÁI TẢI VÀ DANH SÁCH TRỐNG
+========================================= */
+
+.admin-services-feedback {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    min-height: 150px;
+    color: #89999f;
+    text-align: center;
+    font-size: 12px;
+}
+
+.admin-services-feedback span {
+    color: #6b9ba8;
+    font-size: 22px;
+}
+
+.admin-services-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 44px 20px;
+    border: 1px dashed #e1eaec;
+    border-radius: 10px;
+    background: #fbfdfd;
+    text-align: center;
+}
+
+.admin-services-empty>span {
+    display: grid;
+    place-items: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 12px;
+    border-radius: 16px;
+    background: #edf5f7;
+    font-size: 25px;
+}
+
+.admin-services-empty h3 {
+    margin: 0;
+    color: #526a73;
+    font-size: 14px;
+}
+
+.admin-services-empty p {
+    max-width: 400px;
+    margin-top: 8px;
+    color: #89999f;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.admin-services-empty button {
+    margin-top: 16px;
+    padding: 9px 14px;
+    border: 1px solid #d5e6ea;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-services-empty button:hover {
+    background: #f1f8fa;
+}
+
+/* =========================================
+   THẺ DỊCH VỤ
+========================================= */
+
+.admin-services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.admin-service-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 19px;
+    border: 1px solid #e6edef;
+    border-radius: 11px;
+    background: #fff;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.admin-service-card:hover {
+    border-color: #cbdfe4;
+    box-shadow: 0 6px 17px rgba(35, 75, 90, 0.05);
+    transform: translateY(-2px);
+}
+
+.admin-service-card.inactive {
+    background: #fcfdfd;
+}
+
+.admin-service-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-service-card-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #edf5f7;
+    font-size: 20px;
+}
+
+.admin-service-card.inactive .admin-service-card-icon {
+    background: #f1f3f4;
+    filter: grayscale(0.6);
+}
+
+/* TRẠNG THÁI */
+
+.admin-service-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-service-status::before {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    content: "";
+}
+
+.admin-service-status.active {
+    background: #eef8f2;
+    color: #579777;
+}
+
+.admin-service-status.inactive {
+    background: #f1f3f4;
+    color: #87969c;
+}
+
+.admin-service-card h4 {
+    margin-top: 17px;
+    color: #365866;
+    font-size: 15px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+.admin-service-card-description {
+    display: -webkit-box;
+    min-height: 42px;
+    overflow: hidden;
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 11px;
+    line-height: 1.7;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+}
+
+/* GIÁ VÀ THỜI LƯỢNG */
+
+.admin-service-card-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+    padding: 13px;
+    border-radius: 8px;
+    background: #f7fafb;
+}
+
+.admin-service-card-details>div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.admin-service-card-details span {
+    color: #89999f;
+    font-size: 10px;
+}
+
+.admin-service-card-details strong {
+    overflow-wrap: anywhere;
+    color: #49636d;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+.admin-service-card-details .admin-service-card-price {
+    color: #527f8a;
+    font-size: 15px;
+}
+
+/* NGÀY TẠO */
+
+.admin-service-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 13px;
+    padding-top: 11px;
+    border-top: 1px solid #edf1f2;
+}
+
+.admin-service-card-meta span {
+    color: #89999f;
+    font-size: 9px;
+}
+
+.admin-service-card-meta strong {
+    color: #71858d;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+/* NÚT THAO TÁC */
+
+.admin-service-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+.admin-service-edit-button,
+.admin-service-delete-button {
+    padding: 8px 11px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.admin-service-edit-button {
+    border: 1px solid #d5e5e9;
+    background: #f2f8fa;
+    color: #477c89;
+}
+
+.admin-service-edit-button:hover {
+    border-color: #b7d5dc;
+    background: #e8f3f6;
+}
+
+.admin-service-delete-button {
+    border: 1px solid #f0d9d6;
+    background: #fff7f6;
+    color: #b65c52;
+}
+
+.admin-service-delete-button:hover {
+    border-color: #e9c4bf;
+    background: #fbecea;
+}
+
+.admin-service-edit-button:disabled,
+.admin-service-delete-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   ANIMATION VÀ RESPONSIVE
+========================================= */
+
+@keyframes adminServiceFormIn {
+    from {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 1050px) {
+    .admin-services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 850px) {
+    .admin-services-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-service-create-button {
+        width: 100%;
+    }
+
+    .admin-services-toolbar {
+        grid-template-columns: minmax(200px, 1fr) 190px;
+    }
+
+    .admin-service-clear-filter {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+}
+
+@media (max-width: 650px) {
+    .admin-services-header h2 {
+        font-size: 21px;
+    }
+
+    .admin-services-header p {
+        max-width: 320px;
+        font-size: 11px;
+    }
+
+    .admin-services-overview {
+        gap: 9px;
+    }
+
+    .admin-service-overview-card {
+        gap: 9px;
+        padding: 13px 11px;
+    }
+
+    .admin-service-overview-icon {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+        font-size: 16px;
+    }
+
+    .admin-service-overview-card span {
+        font-size: 9px;
+    }
+
+    .admin-service-overview-card strong {
+        font-size: 21px;
+    }
+
+    .admin-service-form-section,
+    .admin-services-section {
+        padding: 18px 15px;
+    }
+
+    .admin-service-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .admin-service-form-group.full {
+        grid-column: auto;
+    }
+
+    .admin-service-form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .admin-service-cancel-button,
+    .admin-service-submit-button {
+        width: 100%;
+    }
+
+    .admin-services-section-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .admin-services-refresh-button {
+        width: 100%;
+    }
+
+    .admin-services-toolbar {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .admin-service-clear-filter {
+        grid-column: auto;
+        width: 100%;
+    }
+
+    .admin-service-card {
+        padding: 16px;
+    }
+
+    .admin-service-actions {
+        flex-direction: column;
+    }
+
+    .admin-service-actions button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .admin-service-card,
+    .admin-service-create-button,
+    .admin-service-form-section {
+        transition: none;
+        animation: none;
+    }
+}
+
+.admin-service-deleted-label {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 11px;
+    border: 1px solid #e5edef;
+    border-radius: 6px;
+    background: #f5f7f8;
+    color: #89999f;
+    font-size: 10px;
+    font-weight: 650;
+}

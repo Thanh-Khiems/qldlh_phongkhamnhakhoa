@@ -1,0 +1,689 @@
+.admin-work-requests-page {
+    width: 100%;
+    color: #344b55;
+}
+
+.admin-work-requests-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.admin-work-requests-eyebrow {
+    color: #78949d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.admin-work-requests-heading h2 {
+    margin: 8px 0 0;
+    color: #344b55;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.admin-work-requests-heading p {
+    margin: 8px 0 0;
+    color: #788b92;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.admin-work-refresh {
+    flex-shrink: 0;
+    padding: 10px 16px;
+    border: 1px solid #dce8eb;
+    border-radius: 8px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-work-refresh:hover {
+    border-color: #a9c6cd;
+    background: #f7fbfc;
+}
+
+.admin-work-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Thông báo thành công và lỗi */
+.admin-work-alert {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 18px;
+    padding: 12px 15px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.admin-work-alert button {
+    flex-shrink: 0;
+    border: 0;
+    background: transparent;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-work-alert.error {
+    border-color: #efd4d1;
+    background: #fff8f7;
+    color: #a45e58;
+}
+
+.admin-work-alert.error button {
+    color: #a45e58;
+}
+
+.admin-work-alert.success {
+    border-color: #d0e8db;
+    background: #f6fbf8;
+    color: #4c8064;
+}
+
+.admin-work-alert.success button {
+    color: #4c8064;
+}
+
+/* Các thẻ thống kê */
+.admin-work-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 23px;
+}
+
+.admin-work-stat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 112px;
+    padding: 19px 20px;
+    border: 1px solid #e7edef;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.admin-work-stat-card>div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.admin-work-stat-card>div>span {
+    color: #738890;
+    font-size: 12px;
+}
+
+.admin-work-stat-card strong {
+    margin-top: 8px;
+    color: #344b55;
+    font-size: 27px;
+    line-height: 1.2;
+}
+
+.admin-work-stat-card small {
+    margin-top: 6px;
+    color: #98a7ac;
+    font-size: 10px;
+}
+
+.admin-work-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #edf5f7;
+    color: #527f8a;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.admin-work-stat-icon.upcoming {
+    background: #eef7f4;
+    color: #5f947b;
+}
+
+.admin-work-stat-icon.overdue {
+    background: #fff3ed;
+    color: #bd7757;
+}
+
+/* Cảnh báo có yêu cầu quá hạn */
+.admin-work-overdue-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 18px;
+    padding: 15px 17px;
+    border: 1px solid #f0dfd1;
+    border-radius: 9px;
+    background: #fffaf6;
+}
+
+.admin-work-notice-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #f7e6da;
+    color: #a96b46;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.admin-work-overdue-notice strong {
+    color: #946343;
+    font-size: 12px;
+}
+
+.admin-work-overdue-notice p {
+    margin: 5px 0 0;
+    color: #987e6d;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Khu vực danh sách */
+.admin-work-section {
+    margin-top: 23px;
+    padding: 22px;
+    border: 1px solid #e8edef;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.admin-work-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.admin-work-section-heading h3 {
+    margin: 0;
+    color: #344b55;
+    font-size: 16px;
+}
+
+.admin-work-section-heading p {
+    margin: 6px 0 0;
+    color: #8a9ba1;
+    font-size: 11px;
+}
+
+/* Tìm kiếm và bộ lọc */
+.admin-work-filters {
+    display: grid;
+    grid-template-columns: minmax(220px, 1.7fr) minmax(150px, 1fr) minmax(140px, 1fr) auto;
+    align-items: end;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #edf1f2;
+    border-radius: 9px;
+    background: #fafcfc;
+}
+
+.admin-work-filters label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.admin-work-filters label>span {
+    color: #647982;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.admin-work-filters input,
+.admin-work-filters select {
+    width: 100%;
+    min-width: 0;
+    height: 38px;
+    padding: 0 11px;
+    border: 1px solid #dfe8eb;
+    border-radius: 7px;
+    outline: none;
+    background: #fff;
+    color: #405963;
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.admin-work-filters input:focus,
+.admin-work-filters select:focus {
+    border-color: #8fb5bf;
+    box-shadow: 0 0 0 3px rgba(82, 127, 138, 0.08);
+}
+
+.admin-work-filters input::placeholder {
+    color: #a4b0b4;
+}
+
+.admin-work-clear-filter {
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid #e1e9eb;
+    border-radius: 7px;
+    background: #fff;
+    color: #6f8991;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-work-clear-filter:hover {
+    background: #f3f8f9;
+}
+
+/* Danh sách yêu cầu */
+.admin-work-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-work-card {
+    padding: 19px;
+    border: 1px solid #e5ecee;
+    border-radius: 10px;
+    background: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin-work-card:hover {
+    border-color: #cbdde1;
+    box-shadow: 0 4px 14px rgba(50, 85, 96, 0.045);
+}
+
+.admin-work-card.is-overdue {
+    border-color: #ecd9cb;
+}
+
+.admin-work-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.admin-work-doctor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.admin-work-doctor-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 39px;
+    height: 39px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #edf5f7;
+    color: #527f8a;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.admin-work-doctor h3 {
+    margin: 0;
+    color: #344b55;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.admin-work-doctor>div:last-child>span {
+    display: block;
+    margin-top: 5px;
+    color: #84969c;
+    font-size: 11px;
+}
+
+.admin-work-card-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 7px;
+}
+
+.admin-work-pending,
+.admin-work-deadline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.admin-work-pending {
+    background: #f0f5f6;
+    color: #68838c;
+}
+
+.admin-work-deadline.upcoming {
+    background: #eef7f3;
+    color: #59876f;
+}
+
+.admin-work-deadline.overdue {
+    background: #fff1e9;
+    color: #b76e48;
+}
+
+/* Thông tin chi tiết yêu cầu */
+.admin-work-details {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+    margin-top: 18px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #f8fafb;
+}
+
+.admin-work-details>div {
+    min-width: 0;
+}
+
+.admin-work-details span {
+    display: block;
+    margin-bottom: 7px;
+    color: #89999f;
+    font-size: 10px;
+}
+
+.admin-work-details strong {
+    display: block;
+    color: #506872;
+    font-size: 12px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.admin-work-type.leave {
+    color: #a27654;
+}
+
+.admin-work-type.shift {
+    color: #527f8a;
+}
+
+/* Lý do */
+.admin-work-reason {
+    margin-top: 15px;
+    padding-top: 14px;
+    border-top: 1px solid #edf1f2;
+}
+
+.admin-work-reason>span {
+    color: #637982;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.admin-work-reason p {
+    margin: 7px 0 0;
+    color: #788b92;
+    font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Nút thao tác */
+.admin-work-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 17px;
+}
+
+.admin-work-card-footer>small {
+    color: #9aa8ad;
+    font-size: 10px;
+}
+
+.admin-work-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.admin-work-approve,
+.admin-work-reject {
+    min-height: 36px;
+    padding: 0 14px;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.admin-work-approve {
+    border: 1px solid #527f8a;
+    background: #527f8a;
+    color: #fff;
+}
+
+.admin-work-approve:hover:not(:disabled) {
+    border-color: #416d78;
+    background: #416d78;
+}
+
+.admin-work-approve:disabled {
+    border-color: #e1e6e8;
+    background: #edf0f1;
+    color: #9aa6aa;
+    cursor: not-allowed;
+}
+
+.admin-work-reject {
+    border: 1px solid #e8d9d6;
+    background: #fff;
+    color: #a56d68;
+}
+
+.admin-work-reject:hover:not(:disabled) {
+    background: #fcf6f5;
+}
+
+.admin-work-reject:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-work-card-warning {
+    margin-top: 13px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    background: #fff8f3;
+    color: #a87351;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Trạng thái tải dữ liệu và danh sách trống */
+.admin-work-feedback {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 170px;
+    color: #81949b;
+    font-size: 12px;
+}
+
+.admin-work-loading-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #79a4af;
+    animation: admin-work-pulse 1s infinite alternate;
+}
+
+@keyframes admin-work-pulse {
+    from {
+        opacity: 0.35;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.admin-work-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 230px;
+    padding: 25px;
+    text-align: center;
+}
+
+.admin-work-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #f0f6f7;
+    color: #6f939d;
+    font-size: 21px;
+}
+
+.admin-work-empty h3 {
+    margin: 14px 0 0;
+    color: #506872;
+    font-size: 14px;
+}
+
+.admin-work-empty p {
+    max-width: 420px;
+    margin: 7px 0 0;
+    color: #8a9ba1;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.admin-work-empty-button {
+    margin-top: 13px;
+    padding: 8px 13px;
+    border: 1px solid #dce8eb;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Hiển thị trên máy tính bảng */
+@media (max-width: 900px) {
+    .admin-work-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-work-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Hiển thị trên điện thoại */
+@media (max-width: 600px) {
+    .admin-work-requests-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-work-requests-heading h2 {
+        font-size: 20px;
+    }
+
+    .admin-work-stats {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .admin-work-stat-card {
+        min-height: 95px;
+    }
+
+    .admin-work-section {
+        padding: 15px;
+    }
+
+    .admin-work-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-work-card {
+        padding: 15px;
+    }
+
+    .admin-work-card-header {
+        flex-direction: column;
+    }
+
+    .admin-work-card-badges {
+        justify-content: flex-start;
+    }
+
+    .admin-work-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px 10px;
+    }
+
+    .admin-work-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-work-actions {
+        width: 100%;
+    }
+
+    .admin-work-actions button {
+        flex: 1;
+    }
+}

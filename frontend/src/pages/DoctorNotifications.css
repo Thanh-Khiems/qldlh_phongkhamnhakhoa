@@ -1,0 +1,702 @@
+/* TRANG THÔNG BÁO DOCTOR */
+
+.doctor-notifications-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* TIÊU ĐỀ */
+
+.doctor-notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 22px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.doctor-notifications-eyebrow {
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.doctor-notifications-header h2 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 22px;
+}
+
+.doctor-notifications-header p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.doctor-notifications-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+/* CHƯA ĐỌC */
+
+.doctor-notifications-count {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 175px;
+    padding: 11px 14px;
+    border: 1px solid #dcecef;
+    border-radius: 10px;
+    background: #f8fbfc;
+}
+
+.doctor-notifications-count-icon {
+    width: 35px;
+    height: 35px;
+    flex: 0 0 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: #eaf3f5;
+    font-size: 17px;
+}
+
+.doctor-notifications-count>div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.doctor-notifications-count strong {
+    color: #527f8a;
+    font-size: 21px;
+    line-height: 1.2;
+}
+
+.doctor-notifications-count>div>span {
+    color: #788b92;
+    font-size: 10px;
+}
+
+/* NÚT LÀM MỚI */
+
+.doctor-notifications-refresh {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 13px;
+    border: 1px solid #dce8eb;
+    border-radius: 8px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-notifications-refresh:hover {
+    border-color: #b9d8df;
+    background: #f2f8fa;
+}
+
+.doctor-notifications-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.doctor-notifications-refresh>span {
+    font-size: 17px;
+    line-height: 1;
+}
+
+/* THỐNG KÊ */
+
+.doctor-notifications-summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 23px;
+}
+
+.doctor-notifications-summary article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 17px 19px;
+    border: 1px solid #e6edef;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.doctor-notifications-summary article>span {
+    color: #788b92;
+    font-size: 11px;
+}
+
+.doctor-notifications-summary article>strong {
+    color: #527f8a;
+    font-size: 23px;
+}
+
+.doctor-notifications-summary article.unread>strong {
+    color: #b18d55;
+}
+
+.doctor-notifications-summary article.read>strong {
+    color: #568875;
+}
+
+/* KHU VỰC DANH SÁCH */
+
+.doctor-notifications-section {
+    margin-top: 25px;
+    padding: 24px;
+    border: 1px solid #e6edef;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(35, 75, 90, 0.025);
+}
+
+.doctor-notifications-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.doctor-notifications-section-heading h3 {
+    color: #294f5d;
+    font-size: 16px;
+}
+
+.doctor-notifications-section-heading p {
+    margin-top: 6px;
+    color: #819099;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* TÌM KIẾM */
+
+.doctor-notifications-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 240px;
+    min-width: 0;
+    padding: 0 11px;
+    border: 1px solid #dfe8eb;
+    border-radius: 8px;
+    background: #fff;
+    transition: 0.2s ease;
+}
+
+.doctor-notifications-search:focus-within {
+    border-color: #84b8c4;
+    box-shadow: 0 0 0 3px rgba(111, 171, 185, 0.1);
+}
+
+.doctor-notifications-search>span {
+    color: #83a0a8;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.doctor-notifications-search input {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #48616c;
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.doctor-notifications-search input::placeholder {
+    color: #a1adb2;
+}
+
+.doctor-notifications-search input::-webkit-search-cancel-button {
+    display: none;
+}
+
+.doctor-notifications-search button {
+    width: 21px;
+    height: 21px;
+    flex: 0 0 21px;
+    border: none;
+    border-radius: 50%;
+    background: #f0f4f5;
+    color: #788b92;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* BỘ LỌC */
+
+.doctor-notifications-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 21px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.doctor-notifications-filter button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid #e5edef;
+    border-radius: 7px;
+    background: #fff;
+    color: #788b92;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-notifications-filter button:hover {
+    border-color: #c9dfe4;
+    background: #f8fbfc;
+}
+
+.doctor-notifications-filter button.active {
+    border-color: #c8dfe4;
+    background: #edf5f7;
+    color: #477c89;
+}
+
+.doctor-notifications-filter button>span {
+    min-width: 19px;
+    padding: 2px 5px;
+    border-radius: 10px;
+    background: #f0f3f4;
+    color: #829198;
+    font-size: 9px;
+    text-align: center;
+}
+
+.doctor-notifications-filter button.active>span {
+    background: #fff;
+    color: #527f8a;
+}
+
+/* KẾT QUẢ LỌC */
+
+.doctor-notifications-result-count {
+    margin-top: 17px;
+    color: #8998a0;
+    font-size: 10px;
+}
+
+.doctor-notifications-result-count strong {
+    color: #527f8a;
+}
+
+/* DANH SÁCH */
+
+.doctor-notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 15px;
+}
+
+.doctor-notification-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    min-width: 0;
+    padding: 19px 20px;
+    border: 1px solid #e7edef;
+    border-radius: 11px;
+    background: #fff;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.doctor-notification-card:hover {
+    border-color: #d3e3e7;
+    box-shadow: 0 4px 14px rgba(35, 75, 90, 0.035);
+}
+
+.doctor-notification-card.unread {
+    border-left: 4px solid #75aeba;
+    background: #fbfeff;
+}
+
+.doctor-notification-card.read {
+    background: #fff;
+}
+
+.doctor-notification-icon {
+    width: 43px;
+    height: 43px;
+    flex: 0 0 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #edf4f6;
+    color: #527f8a;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.doctor-notification-icon.approved {
+    background: #eaf5f0;
+    color: #568875;
+}
+
+.doctor-notification-icon.rejected {
+    background: #f8eeee;
+    color: #a56d68;
+}
+
+.doctor-notification-icon.general {
+    background: #edf4f6;
+    color: #527f8a;
+}
+
+/* NỘI DUNG */
+
+.doctor-notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.doctor-notification-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.doctor-notification-title-row h4 {
+    min-width: 0;
+    color: #344b55;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.doctor-notification-new {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 4px 9px;
+    border-radius: 20px;
+    background: #e8f4f6;
+    color: #397f91;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.doctor-notification-message {
+    margin-top: 9px;
+    color: #687c86;
+    font-size: 11px;
+    line-height: 1.75;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* THỜI GIAN VÀ DANH MỤC */
+
+.doctor-notification-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px 15px;
+    margin-top: 12px;
+}
+
+.doctor-notification-meta>span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #8998a0;
+    font-size: 10px;
+}
+
+.doctor-notification-meta i {
+    color: #8eabb3;
+    font-size: 12px;
+    font-style: normal;
+}
+
+.doctor-notification-category {
+    padding: 4px 8px;
+    border-radius: 5px;
+    background: #f1f6f7;
+    color: #64838c !important;
+}
+
+/* FOOTER THÔNG BÁO */
+
+.doctor-notification-footer {
+    margin-top: 13px;
+}
+
+.doctor-notification-read-button {
+    padding: 8px 12px;
+    border: 1px solid #b8d9df;
+    border-radius: 7px;
+    background: #fff;
+    color: #397f91;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-notification-read-button:hover {
+    border-color: #9fcbd5;
+    background: #eaf5f7;
+}
+
+.doctor-notification-read-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.doctor-notification-read-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #78918b;
+    font-size: 10px;
+}
+
+/* TRẠNG THÁI TẢI VÀ LỖI */
+
+.doctor-notifications-loading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 220px;
+    color: #819099;
+    font-size: 11px;
+}
+
+.doctor-notifications-loading>span {
+    margin-bottom: 11px;
+    color: #6b9ba8;
+    font-size: 32px;
+}
+
+.doctor-notifications-feedback {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 17px;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.doctor-notifications-feedback.error {
+    border: 1px solid #f1ddda;
+    background: #fff7f6;
+    color: #b65c52;
+}
+
+.doctor-notifications-feedback button {
+    flex-shrink: 0;
+    padding: 7px 11px;
+    border: 1px solid #e7c8c4;
+    border-radius: 7px;
+    background: #fff;
+    color: #a95c53;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+/* TRẠNG THÁI TRỐNG */
+
+.doctor-notifications-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 20px;
+    border: 1px dashed #e1eaec;
+    border-radius: 10px;
+    background: #fbfdfd;
+    text-align: center;
+}
+
+.doctor-notifications-empty-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 17px;
+    background: #edf5f7;
+    font-size: 27px;
+}
+
+.doctor-notifications-empty h3 {
+    margin-top: 14px;
+    color: #344b55;
+    font-size: 14px;
+}
+
+.doctor-notifications-empty p {
+    max-width: 400px;
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.doctor-notifications-empty button {
+    margin-top: 16px;
+    padding: 9px 14px;
+    border: 1px solid #d5e6ea;
+    border-radius: 7px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-notifications-empty button:hover {
+    background: #f0f8fa;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .doctor-notifications-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .doctor-notifications-header-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .doctor-notifications-section-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .doctor-notifications-search {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .doctor-notifications-header h2 {
+        font-size: 20px;
+    }
+
+    .doctor-notifications-header p {
+        max-width: 310px;
+        font-size: 11px;
+    }
+
+    .doctor-notifications-summary {
+        gap: 9px;
+    }
+
+    .doctor-notifications-summary article {
+        padding: 13px 12px;
+    }
+
+    .doctor-notifications-summary article>span {
+        font-size: 10px;
+    }
+
+    .doctor-notifications-summary article>strong {
+        font-size: 20px;
+    }
+
+    .doctor-notifications-section {
+        padding: 16px;
+    }
+
+    .doctor-notifications-filter {
+        gap: 6px;
+    }
+
+    .doctor-notifications-filter button {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .doctor-notification-card {
+        gap: 11px;
+        padding: 15px 13px;
+    }
+
+    .doctor-notification-icon {
+        width: 37px;
+        height: 37px;
+        flex-basis: 37px;
+        font-size: 17px;
+    }
+
+    .doctor-notification-title-row h4 {
+        font-size: 12px;
+    }
+
+    .doctor-notification-message {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 390px) {
+    .doctor-notifications-header-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .doctor-notifications-count {
+        width: 100%;
+    }
+
+    .doctor-notifications-refresh {
+        justify-content: center;
+    }
+
+    .doctor-notifications-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .doctor-notifications-refresh,
+    .doctor-notifications-filter button,
+    .doctor-notification-card,
+    .doctor-notification-read-button {
+        transition: none;
+    }
+}

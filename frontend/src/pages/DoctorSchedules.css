@@ -1,0 +1,1140 @@
+/* TRANG LỊCH LÀM VIỆC */
+
+.doctor-schedules-page {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    color: #344b55;
+}
+
+/* TIÊU ĐỀ */
+
+.doctor-schedules-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #e8edef;
+}
+
+.doctor-schedules-eyebrow {
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.doctor-schedules-header h2 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 22px;
+}
+
+.doctor-schedules-header p {
+    margin-top: 7px;
+    color: #788b92;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.doctor-schedules-refresh {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-shrink: 0;
+    padding: 10px 14px;
+    border: 1px solid #dce8eb;
+    border-radius: 8px;
+    background: #fff;
+    color: #527f8a;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-schedules-refresh:hover {
+    border-color: #b9d8df;
+    background: #f2f8fa;
+}
+
+.doctor-schedules-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* THÔNG TIN BÁC SĨ */
+
+.doctor-schedule-doctor-strip {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 23px;
+    padding: 15px 18px;
+    border: 1px solid #e3edf0;
+    border-radius: 11px;
+    background: #f3f8f9;
+}
+
+.doctor-schedule-doctor-avatar {
+    width: 43px;
+    height: 43px;
+    flex: 0 0 43px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #d8e8ec;
+    border-radius: 50%;
+    background: #e5f0f3;
+    color: #527f8a;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.doctor-schedule-doctor-strip>div:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.doctor-schedule-doctor-strip strong {
+    color: #365866;
+    font-size: 13px;
+}
+
+.doctor-schedule-doctor-strip>div:nth-child(2) span {
+    color: #819099;
+    font-size: 11px;
+}
+
+.doctor-schedule-strip-label {
+    margin-left: auto;
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #e8f2f4;
+    color: #608b96;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+/* THỐNG KÊ */
+
+.doctor-schedule-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 23px;
+}
+
+.doctor-schedule-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+    padding: 18px;
+    border: 1px solid #e6edef;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(35, 75, 90, 0.025);
+}
+
+.doctor-schedule-stat-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #edf4f6;
+    color: #527f8a;
+    font-size: 20px;
+}
+
+.doctor-schedule-stat-card>div {
+    min-width: 0;
+}
+
+.doctor-schedule-stat-card p {
+    color: #819099;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.doctor-schedule-stat-card strong {
+    display: block;
+    margin-top: 5px;
+    color: #365866;
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+.doctor-schedule-stat-card.available .doctor-schedule-stat-icon {
+    background: #eaf5f0;
+    color: #568875;
+}
+
+.doctor-schedule-stat-card.locked .doctor-schedule-stat-icon {
+    background: #fbf3e7;
+    color: #ae8950;
+}
+
+.doctor-schedule-stat-card.booked .doctor-schedule-stat-icon {
+    background: #edf2fa;
+    color: #6685b3;
+}
+
+/* KHUNG LỊCH */
+
+.doctor-calendar-section {
+    margin-top: 26px;
+    padding: 25px;
+    border: 1px solid #e6edef;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(35, 75, 90, 0.025);
+}
+
+.doctor-calendar-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.doctor-calendar-period h3 {
+    color: #294f5d;
+    font-size: 19px;
+    text-transform: capitalize;
+}
+
+.doctor-calendar-period p {
+    margin-top: 7px;
+    color: #819099;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.doctor-calendar-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+.doctor-calendar-view-switch {
+    display: inline-flex;
+    padding: 4px;
+    border: 1px solid #e3ecee;
+    border-radius: 8px;
+    background: #f7fafb;
+}
+
+.doctor-calendar-view-switch button {
+    min-width: 57px;
+    padding: 7px 12px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #829199;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-calendar-view-switch button.active {
+    background: #fff;
+    color: #477d8a;
+    box-shadow: 0 1px 5px rgba(35, 75, 90, 0.1);
+}
+
+.doctor-calendar-navigation {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.doctor-calendar-navigation button {
+    min-width: 32px;
+    height: 32px;
+    padding: 0 9px;
+    border: 1px solid #e3ecee;
+    border-radius: 7px;
+    background: #fff;
+    color: #607f89;
+    font-family: inherit;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-calendar-navigation button:hover {
+    border-color: #bfd9df;
+    background: #f2f8fa;
+}
+
+.doctor-calendar-navigation .doctor-calendar-today {
+    padding: 0 11px;
+    color: #527f8a;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+/* CHÚ THÍCH TRẠNG THÁI */
+
+.doctor-calendar-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 17px;
+    margin-top: 21px;
+    padding: 13px 0;
+    border-top: 1px solid #edf1f2;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.doctor-calendar-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #71818b;
+    font-size: 11px;
+}
+
+.doctor-legend-dot {
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+    border-radius: 50%;
+}
+
+.doctor-legend-dot.available {
+    background: #78b69a;
+}
+
+.doctor-legend-dot.locked {
+    background: #d2a45c;
+}
+
+.doctor-legend-dot.booked {
+    background: #7896c0;
+}
+
+.doctor-legend-dot.inactive {
+    background: #b4bdc1;
+}
+
+/* THÔNG BÁO LỖI VÀ ĐANG TẢI */
+
+.doctor-schedule-error {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 18px;
+    padding: 14px 16px;
+    border: 1px solid #f0d9d6;
+    border-radius: 9px;
+    background: #fffafa;
+    color: #b65c52;
+    font-size: 12px;
+}
+
+.doctor-schedule-error button {
+    padding: 7px 12px;
+    border: 1px solid #e7c8c4;
+    border-radius: 7px;
+    background: #fff;
+    color: #a95c53;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.doctor-calendar-feedback {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 240px;
+    color: #819099;
+    font-size: 12px;
+}
+
+.doctor-calendar-loading-icon {
+    margin-bottom: 12px;
+    color: #6b9ba8;
+    font-size: 31px;
+}
+
+/* LỊCH TUẦN / THÁNG */
+
+.doctor-calendar-scroll {
+    width: 100%;
+    margin-top: 16px;
+    overflow-x: auto;
+    padding-bottom: 5px;
+}
+
+.doctor-calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 7px;
+    min-width: 790px;
+}
+
+.doctor-calendar-weekday {
+    padding: 10px 5px;
+    color: #84949b;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.doctor-calendar-day {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    min-height: 151px;
+    padding: 10px;
+    border: 1px solid #e8edef;
+    border-radius: 9px;
+    background: #fff;
+    color: inherit;
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition:
+        border-color 0.18s ease,
+        background 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+.doctor-calendar-day:hover {
+    border-color: #bad7de;
+    background: #f9fcfc;
+}
+
+.doctor-calendar-day.selected {
+    border-color: #75a9b5;
+    background: #f1f8fa;
+    box-shadow: 0 0 0 2px rgba(117, 169, 181, 0.1);
+}
+
+.doctor-calendar-day.today:not(.selected) {
+    border-color: #b8d4da;
+}
+
+.doctor-calendar-day.outside-month {
+    background: #fafcfc;
+    opacity: 0.58;
+}
+
+.doctor-calendar-day.outside-month.selected {
+    opacity: 1;
+}
+
+.doctor-calendar-day-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 9px;
+}
+
+.doctor-calendar-day-number {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    color: #49636d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.doctor-calendar-day.today .doctor-calendar-day-number {
+    background: #527f8a;
+    color: #fff;
+}
+
+.doctor-calendar-today-label {
+    color: #5f929e;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.doctor-calendar-shifts {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.doctor-calendar-shift {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 6px 7px;
+    border-left: 3px solid #82aeb8;
+    border-radius: 4px;
+    background: #edf5f7;
+}
+
+.doctor-calendar-shift strong {
+    overflow: hidden;
+    color: #4d7884;
+    font-size: 10px;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.doctor-calendar-shift span {
+    color: #718b93;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+.doctor-calendar-more {
+    color: #648d98;
+    font-size: 9px;
+    font-weight: 650;
+}
+
+.doctor-calendar-day-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 7px;
+}
+
+.mini-count {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 5px;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 650;
+    line-height: 1.25;
+}
+
+.mini-count.available {
+    background: #eaf5f0;
+    color: #568875;
+}
+
+.mini-count.booked {
+    background: #edf2fa;
+    color: #6685b3;
+}
+
+.mini-count.locked {
+    background: #fbf3e7;
+    color: #ae8950;
+}
+
+.mini-count.inactive {
+    background: #f0f2f3;
+    color: #849197;
+}
+
+.doctor-calendar-total {
+    margin-top: auto;
+    padding-top: 7px;
+    color: #91a0a5;
+    font-size: 9px;
+}
+
+.doctor-calendar-no-shift {
+    margin-top: 15px;
+    color: #a0adb1;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* CHI TIẾT NGÀY */
+
+.doctor-calendar-day-detail {
+    margin-top: 25px;
+    padding-top: 23px;
+    border-top: 1px solid #edf1f2;
+}
+
+.doctor-calendar-detail-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 19px;
+}
+
+.doctor-calendar-detail-heading>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.doctor-calendar-detail-heading h3 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 16px;
+    text-transform: capitalize;
+}
+
+.doctor-calendar-detail-count {
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #edf5f7;
+    color: #648b96;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.doctor-calendar-empty-day {
+    padding: 37px 15px;
+    border: 1px dashed #dfe9ec;
+    border-radius: 10px;
+    background: #fbfdfd;
+    text-align: center;
+}
+
+.doctor-calendar-empty-day>span {
+    font-size: 30px;
+}
+
+.doctor-calendar-empty-day h4 {
+    margin-top: 10px;
+    color: #49636d;
+    font-size: 13px;
+}
+
+.doctor-calendar-empty-day p {
+    margin-top: 6px;
+    color: #89989e;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* THẺ CA LÀM VIỆC */
+
+.doctor-calendar-schedule-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.doctor-calendar-schedule-card {
+    padding: 19px;
+    border: 1px solid #e6edef;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.doctor-calendar-schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.doctor-calendar-schedule-shift {
+    color: #6b9ba8;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.doctor-calendar-schedule-header h4 {
+    margin-top: 6px;
+    color: #365866;
+    font-size: 14px;
+}
+
+.doctor-calendar-schedule-status {
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.doctor-calendar-schedule-status.active {
+    background: #eaf5f0;
+    color: #568875;
+}
+
+.doctor-calendar-schedule-status.inactive {
+    background: #f1f2f3;
+    color: #849197;
+}
+
+.doctor-calendar-schedule-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px 16px;
+    margin-top: 15px;
+    padding: 11px 13px;
+    border-radius: 8px;
+    background: #f7fafb;
+}
+
+.doctor-calendar-schedule-summary span {
+    color: #788b92;
+    font-size: 10px;
+}
+
+.doctor-calendar-no-slots {
+    padding: 15px 0 3px;
+    color: #89989e;
+    font-size: 11px;
+}
+
+/* KHUNG GIỜ TRONG CA */
+
+.doctor-calendar-slot-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.doctor-calendar-slot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    min-height: 76px;
+    padding: 11px;
+    border: 1px solid #e5edef;
+    border-radius: 8px;
+    background: #fff;
+    color: #526873;
+    font-family: inherit;
+    text-align: left;
+}
+
+.doctor-calendar-slot strong {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.doctor-calendar-slot>span {
+    margin-top: 5px;
+    font-size: 10px;
+    font-weight: 650;
+}
+
+.doctor-calendar-slot small {
+    margin-top: 5px;
+    font-size: 9px;
+    line-height: 1.4;
+}
+
+.doctor-calendar-slot.available {
+    border-color: #dcece4;
+    background: #f5faf7;
+}
+
+.doctor-calendar-slot.available>span {
+    color: #568875;
+}
+
+.doctor-calendar-slot.locked {
+    border-color: #f0e3cc;
+    background: #fdf9f1;
+}
+
+.doctor-calendar-slot.locked>span,
+.doctor-calendar-slot.locked small {
+    color: #ae8950;
+}
+
+.doctor-calendar-slot.booked {
+    border-color: #dce5f1;
+    background: #f3f6fb;
+    cursor: pointer;
+    transition: 0.18s ease;
+}
+
+.doctor-calendar-slot.booked:hover {
+    border-color: #a9bfdf;
+    background: #eaf0f9;
+    box-shadow: 0 3px 10px rgba(88, 117, 157, 0.08);
+}
+
+.doctor-calendar-slot.booked>span {
+    color: #6685b3;
+}
+
+.doctor-calendar-slot .doctor-slot-view-hint {
+    color: #6d8bb5;
+    font-weight: 650;
+}
+
+.doctor-calendar-slot.inactive {
+    border-color: #e9edef;
+    background: #f5f6f6;
+    color: #a0aaae;
+}
+
+.doctor-calendar-slot.inactive>span {
+    color: #929da1;
+}
+
+.doctor-calendar-slot:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+/* MODAL CHI TIẾT LỊCH HẸN */
+
+.doctor-schedule-modal-overlay {
+    position: fixed;
+    z-index: 1100;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(25, 45, 53, 0.38);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.doctor-schedule-appointment-modal {
+    width: 100%;
+    max-width: 590px;
+    max-height: 88vh;
+    overflow-y: auto;
+    border: 1px solid #e5edef;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(20, 45, 55, 0.2);
+    animation: doctorScheduleModalIn 0.2s ease;
+}
+
+.doctor-schedule-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px 24px;
+    border-bottom: 1px solid #edf1f2;
+}
+
+.doctor-schedule-modal-header>div>span {
+    color: #6b9ba8;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.doctor-schedule-modal-header h3 {
+    margin-top: 7px;
+    color: #294f5d;
+    font-size: 19px;
+}
+
+.doctor-schedule-modal-close {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    border: none;
+    border-radius: 50%;
+    background: #f1f5f6;
+    color: #607680;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.doctor-schedule-modal-close:hover {
+    background: #e6eff1;
+}
+
+.doctor-schedule-modal-content {
+    padding: 22px 24px;
+}
+
+.doctor-schedule-modal-time {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 14px;
+    border-radius: 9px;
+    background: #f3f8f9;
+}
+
+.doctor-schedule-modal-time>div,
+.doctor-schedule-modal-info>div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    min-width: 0;
+}
+
+.doctor-schedule-modal-time span,
+.doctor-schedule-modal-info span {
+    color: #84939b;
+    font-size: 11px;
+}
+
+.doctor-schedule-modal-time strong,
+.doctor-schedule-modal-info strong {
+    overflow-wrap: anywhere;
+    color: #48616c;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.doctor-schedule-modal-section {
+    margin-top: 22px;
+}
+
+.doctor-schedule-modal-section h4 {
+    margin-bottom: 13px;
+    color: #365866;
+    font-size: 13px;
+}
+
+.doctor-schedule-modal-info {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+    padding: 15px;
+    border: 1px solid #edf1f2;
+    border-radius: 9px;
+}
+
+.doctor-schedule-appointment-status {
+    display: inline-flex;
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #edf4f6;
+    color: #527f8a;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.doctor-schedule-modal-note {
+    margin-top: 22px;
+}
+
+.doctor-schedule-modal-note>span {
+    color: #72939e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+}
+
+.doctor-schedule-modal-note p {
+    margin-top: 9px;
+    padding: 13px 14px;
+    border: 1px solid #edf1f2;
+    border-radius: 8px;
+    background: #fbfcfc;
+    color: #526a74;
+    font-size: 12px;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.doctor-schedule-missing-appointment {
+    margin-top: 20px;
+    padding: 14px;
+    border: 1px solid #f0e3cc;
+    border-radius: 8px;
+    background: #fdf9f1;
+    color: #977b4e;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.doctor-schedule-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding: 15px 24px;
+    border-top: 1px solid #edf1f2;
+}
+
+.doctor-schedule-modal-footer button {
+    padding: 9px 19px;
+    border: 1px solid #dfe8eb;
+    border-radius: 8px;
+    background: #fff;
+    color: #607680;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.doctor-schedule-modal-footer button:hover {
+    background: #f5f8f9;
+}
+
+@keyframes doctorScheduleModalIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+    .doctor-schedule-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .doctor-calendar-slot-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 760px) {
+    .doctor-calendar-section {
+        padding: 19px;
+    }
+
+    .doctor-calendar-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .doctor-calendar-controls {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .doctor-calendar-slot-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .doctor-schedules-header {
+        align-items: flex-start;
+    }
+
+    .doctor-schedules-header h2 {
+        font-size: 20px;
+    }
+
+    .doctor-schedules-header p {
+        max-width: 230px;
+        font-size: 11px;
+    }
+
+    .doctor-schedules-refresh {
+        padding: 9px 10px;
+        font-size: 0;
+    }
+
+    .doctor-schedules-refresh::first-letter {
+        font-size: 17px;
+    }
+
+    .doctor-schedule-doctor-strip {
+        padding: 13px;
+    }
+
+    .doctor-schedule-strip-label {
+        display: none;
+    }
+
+    .doctor-schedule-stat-grid {
+        gap: 9px;
+    }
+
+    .doctor-schedule-stat-card {
+        align-items: flex-start;
+        gap: 9px;
+        padding: 13px 10px;
+    }
+
+    .doctor-schedule-stat-icon {
+        width: 34px;
+        height: 34px;
+        flex-basis: 34px;
+        font-size: 16px;
+    }
+
+    .doctor-schedule-stat-card p {
+        font-size: 10px;
+    }
+
+    .doctor-schedule-stat-card strong {
+        font-size: 20px;
+    }
+
+    .doctor-calendar-section {
+        padding: 15px;
+    }
+
+    .doctor-calendar-period h3 {
+        font-size: 17px;
+    }
+
+    .doctor-calendar-controls {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .doctor-calendar-legend {
+        gap: 10px 13px;
+    }
+
+    .doctor-calendar-legend-item {
+        font-size: 10px;
+    }
+
+    .doctor-calendar-detail-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .doctor-calendar-schedule-card {
+        padding: 15px;
+    }
+
+    .doctor-calendar-schedule-summary {
+        gap: 8px 11px;
+    }
+
+    .doctor-calendar-slot-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .doctor-schedule-modal-overlay {
+        padding: 10px;
+    }
+
+    .doctor-schedule-modal-header,
+    .doctor-schedule-modal-content {
+        padding: 18px;
+    }
+
+    .doctor-schedule-modal-time,
+    .doctor-schedule-modal-info {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-schedule-modal-footer {
+        padding: 13px 18px;
+    }
+}
